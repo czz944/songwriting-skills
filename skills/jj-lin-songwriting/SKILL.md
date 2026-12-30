@@ -59,3 +59,14 @@ Bright, crystal-clear, agile Mandopop male tenor with a light head-dominant mixe
 - **Do not over-clutter the mix**: His ballads breathe through clarity between piano, strings, and centered vocal.
 - **Avoid inventing unverified easter eggs**: Stick to confirmed credits and production techniques (like the Esplanade binaural recording of *不为谁而作的歌*).
 - **Separate composition from lyricist contributions**: Credit lyrical themes (gratitude, regret, memory) to collaborators such as 林秋离, 林夕, or 易家扬.
+
+## 深度补充: 本人访谈心得 (2026-12-30 按蒸馏深度标准加强)
+
+来源: HYPEBEAST 专访。
+
+- 流行是被很多人肯定后才变流行, 不是继续做已流行的东西; 跟风复制不是流行, 吸收磨合才是。
+- 诚实打动听众: 童年与成长成就本质, 学会和自己相处音乐就诚实。
+- 多听不限类型: 做 Hip hop 也要听爵士摇滚 EDM, 能欣赏每种音乐才能与听众共鸣, 潜意识形成 dress code。
+- Everyone appreciates simplicity: 简单俐落和弦旋律节奏跨时代地域文化; 最短时间写最优美旋律。
+- HOOK 最简单最短, 最重要的东西放 HOOK 唱, 堆叠或删减凸显; 不为谁而做的歌副歌是他满意的 HOOK, 后获金曲最佳作曲。
+- 合作要音乐上的同类, 频率合默契自然; 每个环节亲力亲为是音乐人原则。

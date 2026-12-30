@@ -55,3 +55,13 @@ Warm, weathered Mandopop male baritone-tenor with natural grit, intimate close-m
 - **Do not over-produce or add glossy vocal tuning**: Heavy pitch correction, trap drums, or bright synth pads erase his hallmark tactile honesty.
 - **Avoid belting from bar one**: The raw late-song lift only works because early verses stay conversational and unforced.
 - **Separate composition/performance from lyric analysis**: Pair this skill with `jonathan-lee-lyrics` when both writing words and directing melody/arrangement.
+
+## 深度补充: 本人心得 (2026-12-30 按蒸馏深度标准加强)
+
+与 jonathan-lee-lyrics 深度补充同源 (浙音分享), 创作层要点:
+
+- 歌词领先, 曲与编曲为词服务; 自认旋律和声一般。
+- 观察者先行: 写别人讲不出的故事, 保安按摩师摆摊姑娘入歌。
+- 慢工: 一百个金句两万句里挑, 不要急。
+- 吉他是被低估的乐器, 不同曲目情感需不同吉他, 刚哭过的中年男人一把打弦吉他就够。
+- 材料边界: 搜索到的内容农场文章细节矛盾已剔除不用。

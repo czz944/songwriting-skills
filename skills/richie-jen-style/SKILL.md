@@ -62,3 +62,11 @@ Warm, earnest, earthy Mandopop male baritone-tenor with a natural, approachable 
 - **Avoid gloomy darkness**: Even his saddest ballads carry resilience and warmth rather than gothic despair.
 - **Credit collaborators accurately**: Distinguish Richie Jen's vocal persona from songwriters/arrangers like 小虫, 陈爱珍, 周国仪, 刘思铭, 刘志宏, and 阿牛.
 - **Do not quote full copyrighted lyrics**: Reference only brief illustrative lines when explaining style or phrasing.
+
+## 深度补充: 本人访谈与语境 (2026-12-30 按蒸馏深度标准加强)
+
+- 熟悉的声音加新意: 大家熟悉他的声音, 要符合期望又创造新意, 收歌创作花功夫思考。
+- 绝世好男人人设是角色积累: 气管炎靠他讨人喜欢的角色说服力, 不是怕老婆是尊重, 相敬如宾。
+- 音乐跨越民族: 听不懂蒙古语仍被梦中的额吉感动想到妈妈, 与蒙古小朋友合作嘿嘿岱日查。
+- 赛跑自填词曲: 四川灾区探访后写励志歌, 人生如赛道跑赢昨天的自己。
+- 材料边界: 一手深度访谈稀少, 多为专辑宣传访谈; 写他靠作品与人设, 不编创作理论。

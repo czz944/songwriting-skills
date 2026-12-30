@@ -54,3 +54,13 @@ Rich, grounded Japanese/East Asian female alto-mezzo with strong warm chest reso
 - **Do not make the vocal overly cute or breathy-pop**: Miyuki Nakajima's emotional gravity depends on warm, solid chest resonance.
 - **Keep adaptation histories accurate**: Verify exact original Japanese titles when referencing Chinese covers (for example, *伤心太平洋* comes from *幸せ*, *容易受伤的女人* from *ルージュ*, *漫步人生路* from *ひとり上手*).
 - **Avoid quoting full copyrighted lyrics**: Cite only brief illustrative motifs when analyzing songs.
+
+## 深度补充: 本人访谈与夜会 (2026-12-30 按蒸馏深度标准加强)
+
+来源: 新剧杂志夜会访谈抄录 (歌迷站转载)。
+
+- 因为语言投身音乐: 喜欢语言, 戏剧电视诗都感兴趣; 由字而歌由歌而剧。
+- 夜会自 1989 年: 编导演唱全包, 旧曲换编曲唱法在故事中产生新意义, 场面缺歌才写新歌, 不为介绍新专辑。
+- 标题不必切中题旨, 让人意外这在演什么比哈哈演这种东西更有兴趣。
+- 反应迟钝自述: DJ 时靠明信片才快, 平时被呛支吾回家; 顽固, 邯郸之梦不认同老师解释记了几十年。
+- 很少公开受访, 作品留谜; 材料边界: 一手访谈稀少, 不编心得。
