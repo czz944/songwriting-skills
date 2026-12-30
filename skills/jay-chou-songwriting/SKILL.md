@@ -92,6 +92,13 @@ Use these concrete archetypes to spot or invent "aha" details where music, lyric
 - **修辞密度**: 类迭连用三个"惹"让芭蕉门环活过来, 转化把美拟物成一缕飘散, 譬喻把千年秘密比作绣花针落地。词层细节见 `vincent-fang-lyrics`。
 - **Credit 分层**: 词方文山, 曲周杰伦, 编曲钟兴民。编曲是二度创作: 同一旋律换配器, 情绪截然不同, 写中国风先定编曲的远近虚实再定乐器清单。
 
+## Song-Anchored Distillation: 《雨下一整晚》(2010, 《跨时代》)
+
+- **一半现代一半古代的中途变身**: 前半段简单吉他抒情加现代 R&B 唱腔, 场景是雨夜闹区街头; 一遍歌之后背景突然加入二胡、京鼓、古筝, 唱腔转模拟京剧吊嗓, 场景回溯古代小巷纸伞姑娘。同一首歌内完成时空切换, 靠配器和唱腔同时换, 旋律不断。周杰伦自述写太多中国风想转变, 改成一半中国风一半小品。
+- **雨作时空传送门**: 同一场雨下在两个时代, 雨声和雨景是唯一不变的元素, 听众靠它完成穿越。借方法: 选一个跨时代不变的自然元素 (雨、月、风) 当锚, 其余全部换掉。
+- **编曲拿奖的切换点**: 钟兴民凭此曲获首届全球流行音乐金榜年度最佳编曲。切换不是渐变是急转: 一遍完整现代段落建立预期, 再整段翻面, 惊喜来自落差。
+- **Credit 分层**: 词方文山, 曲周杰伦, 编曲钟兴民。现代段的吉他抒情与古代段的民族乐器群、京剧吊嗓模拟都是编曲与唱腔层设计, 词层短句写景见 `vincent-fang-lyrics`。
+
 ## Gotchas
 
 - **Do not invent unverified easter eggs or music theory**: Fan lore around Jay Chou is full of unverified rumors. Only cite exact timestamps, chord names, or hidden-audio claims you have verified or clearly label fan interpretations as theories.
