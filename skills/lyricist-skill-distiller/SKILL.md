@@ -1,0 +1,63 @@
+---
+name: lyricist-skill-distiller
+description: Research and distill a lyricist's or song lyric's creative inspiration, writing techniques, rhetorical devices, imagery systems, and clever wordplay (创作灵感、创作手法、创作巧思) into a reusable SKILL.md. Use when the user gives a lyricist name (such as 方文山, 林夕, 黄伟文, 李宗盛, 黄俊郎), a specific song title (such as 发如雪, 青花瓷, 富士山下), or asks to turn a lyricist/lyric style into a skill.
+allowed-tools: google skills
+---
+
+# lyricist-skill-distiller
+
+A meta-skill that researches a lyricist or signature song's lyric craft, extracts verified inspiration, structural habits, imagery, and micro-craft details, and packages the result into a reusable lyricist skill.
+
+## When to Use
+
+- The user names a lyricist (e.g., 方文山, 林夕, 黄伟文, 李宗盛) and wants to distill their lyric-writing style into a skill
+- The user names a specific song (e.g., 《发如雪》, 《青花瓷》, 《晴天》) and wants its lyric inspiration, techniques, and wordplay distilled into a reusable skill
+- The user asks to build a "skill about writing lyrics like X" or save the breakdown so other agents can reuse it
+
+## Workflow
+
+### Step 1: Identify Scope & Target Name
+
+Determine whether the input is:
+- **Lyricist-wide**: Distill recurring signatures across 4 to 6 representative songs.
+- **Song-anchored**: Deep-dive the named song first (exact inspiration, structure, key lines, rhyme, hidden callbacks), then extract transferable rules for that lyricist or sub-style.
+
+Choose a clean kebab-case skill name (`<lyricist-pinyin-or-english>-lyrics` or `<song-slug>-lyrics`, e.g., `vincent-fang-lyrics` or `fa-ru-xue-lyrics`). Keep it 1 to 5 words, lowercase a-z, 0-9, and hyphens only.
+
+### Step 2: Research Verified Sources
+
+Run focused web searches before drafting. Gather concrete, attributed facts across four dimensions:
+- **Creative inspiration & backstory (创作灵感与背景)**: Real-life stories, literary/historical allusions (典故/化用), visual/film references, or brief context from the composer/singer.
+- **Structural & rhythmic craft (结构、韵脚与断句)**: Verse/chorus contrast, rhyme scheme (押韵与破韵), enjambment, syllable density, and how lyrics lock into the melody's stress and breaths.
+- **Imagery & rhetoric system (意象与修辞手法)**: Recurring motifs (color, weather, objects, time), montage/jump-cut framing (蒙太奇画面感), juxtaposition (反差), personification, classical-modern phrasing (古今融汇/文白夹杂).
+- **Clever details & wordplay (创作巧思与彩蛋)**: Double entendres (双关), homophones (谐音), acrostics or shape formatting, self-referential callbacks to earlier works, restrained omissions, or final-line twists.
+
+Use short, targeted search queries such as:
+- `<lyricist or song> 作词 创作灵感 采访 解析`
+- `<song> 歌词 典故 修辞 手法 押韵 彩蛋`
+- `<lyricist> 写词 特点 意象 蒙太奇 习惯`
+
+### Step 3: Draft the Distilled SKILL.md
+
+Structure the generated skill cleanly (under 500 lines, imperative voice, no em-dashes or en-dashes, blank line before every list):
+
+1. **Frontmatter**: `name` and trigger-rich `description` mentioning both Chinese and English names, signature songs, and lyric-writing/analysis trigger phrases.
+2. **When to Use**: Bullet list of analysis and lyric-generation scenarios.
+3. **Inspiration & Worldview**: Brief summary of core emotional themes, literary/cultural sources, and recurring narrative point of view.
+4. **Core Lyric Techniques**: Concrete, actionable rules grouped by Imagery/Montage, Rhetoric/Allusion, Structure/Rhyme, and Melody Fit. Cite exact short lines only when illustrating a verified technique.
+5. **Signature Micro-Craft & Clever Details (小巧思)**: Bullet list of verified examples linking the exact lyric trick to the emotional effect it produces ("why it works").
+6. **Analysis & Generation Workflow**: A repeatable 3 to 4 step checklist for analyzing a song in this style or writing fresh lyrics using the distilled rules.
+7. **Gotchas**: Common clichés to avoid when imitating this lyricist (for example, piling up archaic words without a story spine or forcing rhymes that break natural speech).
+
+### Step 4: Save or Deliver
+
+- Save the generated skill directly via the skill-saving tool unless the user asked only for preview text.
+- If a skill with the chosen name already exists (`already_exists`), do not overwrite automatically. Tell the user and ask whether to update the existing skill or pick a new name.
+- If the user also wants to share the skill with other agents or upload it to GitHub, provide the complete `SKILL.md` in a clean Markdown code block (path convention: `skills/<skill-name>/SKILL.md`).
+
+## Gotchas
+
+- **Verify allusions and origin stories**: Fan analyses often over-interpret or invent historical allusions. Only state backstories or literary citations supported by interviews, liner notes, or reliable commentary; label debatable readings as common interpretations.
+- **Avoid quoting full copyrighted lyrics**: Quote only brief illustrative phrases (a single line or a few words) needed to explain a technique, never full songs.
+- **Distill transferable craft, not just trivia**: Every biography fact or song anecdote should connect to a concrete writing rule another agent can apply when analyzing or drafting new lyrics.
+- **Respect lyricist vs. composer roles**: Separate pure lyric choices (wordplay, allusion, rhyme twist) from music/production tricks (string counterpoint, panning, reverb), noting synergy when both cooperate.
