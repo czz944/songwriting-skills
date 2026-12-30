@@ -71,3 +71,7 @@ Smooth light male tenor with a polished, conversational delivery and brief false
 - **Separate the collaborators' layers**: Credit Stargate for the harp-and-clap production frame, Shea Taylor and Sauce for soulful cuts, rather than attributing everything to the singer. He co-writes nearly everything; the pen is his, the frame is shared.
 - **Describe vocal traits, not just the name**: For AI music prompts, concrete descriptors (light tenor, falsetto touches, stacked self-harmony) work better and avoid platform artist-name filters.
 - **Avoid quoting full copyrighted lyrics**: Reference only brief phrases when illustrating delivery or hook construction.
+
+## 深度补充: 本人访谈心得 (2026-12-30 按蒸馏深度标准加强)
+
+自认 songwriter/singer 顺序不反, 写歌是他的入场券; 过程 messy and scattered, 自由表达即风格引李小龙; 没有新东西, 把前人伟大倒进自己容器; 为别人写要 embody 对方, 旋律永不过时, 不追 fad; 听 track 15-20 分钟写完, 灵感可来自垃圾桶和椅子; 影响 Prince/MJ/Stevie Wonder。

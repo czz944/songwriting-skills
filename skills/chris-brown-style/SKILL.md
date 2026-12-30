@@ -65,3 +65,7 @@ Light lyric tenor with a bright, elastic, soulful tone. Agile rhythmic phrasing 
 - **Borrow craft, not biography**: The public record around the artist is contentious. Distill the vocal and songwriting technique; do not build persona, lyrical themes, or marketing on glorifying it.
 - **Describe vocal traits, not just the name**: For AI music prompts, concrete descriptors (light lyric tenor, falsetto hook, pentatonic runs) work better and avoid platform artist-name filters.
 - **Avoid quoting full copyrighted lyrics**: Reference only brief phrases when illustrating delivery or hook construction.
+
+## 深度补充: 本人访谈心得 (2026-12-30 按蒸馏深度标准加强)
+
+自称 eclectic, 乡村钢琴重金属打动就喜欢; 做 feel-good 可跳舞又陪人过日子的音乐; 约 15000 首未发行, 家里建录音室灵感即录, 常录是磨剑; 为 Jonas Brothers/Rihanna 写过歌, 跨类型实验; 只蒸馏手艺边界不变。

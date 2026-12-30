@@ -65,3 +65,7 @@ High tenor with a slightly raspy, breathy, emotionally exposed tone. Low convers
 - **Sentiment without self-pity**: The narrator reports and accepts; he does not beg the listener for sympathy. Keep the last line level.
 - **Describe vocal traits, not just the name**: For AI music prompts, concrete descriptors (breathy high tenor, fragile falsetto break, straight tone) work better and avoid platform artist-name filters.
 - **Avoid quoting full copyrighted lyrics**: Reference only brief phrases when illustrating delivery or hook construction.
+
+## 深度补充: 本人访谈心得 (2026-12-30 按蒸馏深度标准加强)
+
+入伍因军队付学费, 科索沃经历是世界教育; You're Beautiful 是专辑广告歌 crystal clear, Goodbye My Lover 更私人; 不写酷写真实, 真实生活不酷; 写歌持续进行, 信的歌可能没水花不喜欢的可能大火; 后期从只写自己转向写孩子父母时光。

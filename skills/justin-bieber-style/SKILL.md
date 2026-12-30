@@ -142,3 +142,7 @@ Light lyric tenor with a warm, smoky, breathy tone and a slightly nasal edge. So
 - **Faith and marriage themes need care**: Borrow the confessional structure without parodying belief or presenting tabloid narrative as fact.
 - **Describe vocal traits, not just the name**: For AI music prompts, concrete descriptors (breathy light tenor, pillowy falsetto flip, close-mic verses) work better and avoid platform artist-name filters.
 - **Avoid quoting full copyrighted lyrics**: Reference only brief phrases when illustrating delivery or hook construction.
+
+## 深度补充: 本人访谈心得 (2026-12-30 按蒸馏深度标准加强)
+
+SWAG 时期 jam 式创作: 客厅圈子乐器即兴半小时出 sketch; 与 Andrew Watt 不说话先弹半小时, 创作不需言语; 数百小时 pre-production 全录下来不丢素材; 婚姻父职名利是 SWAG 主题, lo-fi 不抛光。

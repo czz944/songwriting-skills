@@ -65,3 +65,7 @@ Warm light tenor with a slightly husky, close-mic conversational tone. Quick rhy
 - **Cheap to perform, hard to dislodge**: If the arrangement needs a full band to work, it has drifted from the method. Simplify until one person with a guitar could carry it.
 - **Describe vocal traits, not just the name**: For AI music prompts, concrete descriptors (warm light tenor, dense rhythmic verses, open-vowel chorus) work better and avoid platform artist-name filters.
 - **Avoid quoting full copyrighted lyrics**: Reference only brief phrases when illustrating delivery or hook construction.
+
+## 深度补充: 本人访谈心得 (2026-12-30 按蒸馏深度标准加强)
+
+14 岁因没人愿组乐队学 loop pedal, Gary Dunne 教他; 用 loop 演的歌就是在 loop 上写的; 感觉决定曲风不设限; Photograph 三音钢琴 loop 上 10 分钟哼出; 与 Aaron Dessner 先给成品他填词, 午饭前两首; 制作人像心理医生聊生活挖歌。

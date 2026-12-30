@@ -64,3 +64,7 @@ Bright high tenor with a clear, punchy, soul-influenced tone. Rhythmically exact
 - **Do not write down to the belt**: Transposing everything comfortable removes the top-shelf tension. Write for the upper register and let falsetto handle what sits above it.
 - **Describe vocal traits, not just the name**: For AI music prompts, concrete descriptors (bright high tenor, clipped consonants, harmony stack answers) work better and avoid platform artist-name filters.
 - **Avoid quoting full copyrighted lyrics**: Reference only brief phrases when illustrating delivery or hook construction.
+
+## 深度补充: 本人访谈心得 (2026-12-30 按蒸馏深度标准加强)
+
+写歌从不强迫, 飞机上或睡前想法突至, 有时次日完成有时一年; 每首歌都真心才发, 专辑只放 9-10 首; 做专辑要做电影, Purple Rain/Thriller 蓝图; Vegas 驻唱逼出舞台炸场歌, 上台要烧舞台; 父亲是 DNA, 粉戒指漆皮鞋都来自他; 95% 音乐关于爱, 让女孩在舞池笑。

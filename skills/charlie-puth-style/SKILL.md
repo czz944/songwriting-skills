@@ -65,3 +65,7 @@ Light tenor with a smooth, slightly nasal modern pop tone and exact intonation. 
 - **Jazz chord dosage**: One per song. Stacking extensions everywhere turns radio pop into a theory exercise.
 - **Describe vocal traits, not just the name**: For AI music prompts, concrete descriptors (light tenor, seamless falsetto flip, stacked self-harmonies) work better and avoid platform artist-name filters.
 - **Avoid quoting full copyrighted lyrics**: Reference only brief phrases when illustrating delivery or hook construction.
+
+## 深度补充: 本人访谈心得 (2026-12-30 按蒸馏深度标准加强)
+
+习惯全自己做, 请工程师只会被他推开; 绝对音感方便在脑中换调加速, 但做音乐不需要它; 人人用 autotune 说不用是撒谎; 下台后能量写出 We Don't Talk Anymore 与 Attention; TikTok 向粉丝要反馈与声音素材; 过度思考适合做歌不适合跳舞。

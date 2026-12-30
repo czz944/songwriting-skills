@@ -83,3 +83,7 @@ Dark, warm male tenor with a weighty, emotive falsetto that keeps chest resonanc
 - **Persona is not biography**: Treat the self-destructive narrator as a constructed character. Borrow the emotional structure without glamorizing the damage or presenting lyrics as the artist's diary.
 - **Describe vocal traits, not just the name**: For AI music prompts, concrete descriptors (weighty falsetto, close-mic verses, cinematic reverb tail) work better and avoid platform artist-name filters.
 - **Avoid quoting full copyrighted lyrics**: Reference only brief phrases when illustrating delivery or hook construction.
+
+## 深度补充: 本人访谈心得 (2026-12-30 按蒸馏深度标准加强)
+
+最怕被说他本可以伟大, 主动找 Max Martin 学做 smash, 不是放弃暗黑是找 Top40 与 R 级的甜点; 与长辈合作不能不学; 为电影写歌重写六次对齐主题; Hurry Up Tomorrow 先有电影后写歌对画面; 2022 失声是恐慌发作, 人设是 15 年电影, 想亲手喊 cut。
