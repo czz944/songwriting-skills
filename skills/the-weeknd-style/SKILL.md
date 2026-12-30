@@ -5,7 +5,7 @@ description: Analyze, direct, and generate songs or AI music prompts in the styl
 
 # the-weeknd-style
 
-A practical craft guide distilled from The Weeknd's vocal identity, era-by-era production lanes, and signature micro-craft, from the 2011 mixtape trilogy (*House of Balloons*, *Thursday*, *Echoes of Silence*) through *After Hours* and *Dawn FM*.
+A practical craft guide distilled from The Weeknd's vocal identity, era-by-era production lanes, and signature micro-craft, from the 2011 mixtape trilogy (*House of Balloons*, *Thursday*, *Echoes of Silence*) through the second trilogy of *After Hours*, *Dawn FM*, and *Hurry Up Tomorrow* (2025), which closes the persona's arc.
 
 ## When to Use
 
@@ -19,6 +19,7 @@ A practical craft guide distilled from The Weeknd's vocal identity, era-by-era p
 - **Seamless register transitions**: Chest, mixed voice, and falsetto connect without a break. He sustains and floats rather than belts; power comes from placement and melody, not volume.
 - **Close-mic intimacy inside huge space**: The dry vocal sits upfront, almost whispered in a dark room, while long plate or hall reverb blooms behind it. That front-dry / back-vast separation is the signature depth.
 - **Softened consonants, vowel-led phrasing**: Diction stays clear but consonants are rounded, vibrato is minimal and late, and ad-libs run pentatonic and liquid rather than staccato.
+- **Light lyric tenor, Ethiopian melisma**: Reported range spans over three octaves with a natural tessitura in the upper fourth octave; the tremulous vibrato and Arabic-influenced melisma trace to Ethiopian singing (Aster Aweke) filtered through Michael Jackson and Prince. Ornaments stay small: upper mordents and liquid runs, never showpiece riffing.
 - **Pitch correction as texture**: Early mixtapes let correction stay audible and loose; later records polish it warm and subtle. Either way it smooths the falsetto without removing vulnerability.
 
 ### Ready-to-Use AI Music `Vocal:` Descriptor
@@ -31,9 +32,11 @@ Dark, warm male tenor with a weighty, emotive falsetto that keeps chest resonanc
 ## Core Songwriting & Harmony
 
 - **Minor-key loops, mood over chord count**: Most lanes circle a small set of minor chords and let bass movement, synth timbre, and vocal melody carry the drama. Repetition is the point; the hook drills in.
+- **Dorian lift inside the minor loop**: The synth-pop lane raises the 6th degree so the iv chord turns major, giving minor harmony a driving, hopeful edge. *Blinding Lights* loops Fm, Cm, Eb, Bb at about 171 BPM; the major Bb is the lift. Try it in any minor key: Am, Em, G, D.
+- **Bright loop, minor twist**: The other pop lane starts major and smuggles sadness in through the iii chord and sevenths. *Save Your Tears* loops C, Am7, Em7, G (I, vi7, iii7, V) at about 118 BPM, with a sus4 dominant leaning into the hook.
 - **Two rhythmic worlds**: Trap-influenced half-time verses with submerged drums for the dark R&B lane; driving four-on-the-floor synth-pop choruses for the Max Martin lane (*Blinding Lights*, *Save Your Tears*). Pick one per song, or let the chorus switch worlds.
 - **Hook as confession**: Choruses state the narrator's damage plainly and repeat it like a mantra, while verses stay fragmented, sensory, and scene-based.
-- **Era lanes, one persona**: Mixtape trilogy (sparse, drugged-out dark R&B), *Beauty Behind the Madness* / *Starboy* (pop crossover), *After Hours* (1980s synth-pop concept), *Dawn FM* (city pop, funk, radio-station framing). The antihero narrator stays constant; the production era changes around him.
+- **Era lanes, one persona**: Mixtape trilogy (sparse, drugged-out dark R&B), *Beauty Behind the Madness* / *Starboy* (pop crossover), *After Hours* (1980s synth-pop concept), *Dawn FM* (city pop, funk, radio-station framing), *Hurry Up Tomorrow* (2025, the second trilogy's close and the persona's farewell). The antihero narrator stays constant; the production era changes around him.
 
 ## Arrangement, Instruments & Space
 
@@ -47,6 +50,7 @@ Dark, warm male tenor with a weighty, emotive falsetto that keeps chest resonanc
 - **Concept-album continuity**: Albums run as one night or one broadcast, with track transitions, interludes, and recurring visual persona (the red suit, the *Dawn FM* radio host) tying songs into a single arc.
 - **Euphoria that never lands**: Bright synth-pop production under self-loathing lyrics. The chorus suggests release while the words confess the opposite; that mismatch is the emotional engine.
 - **Sample archaeology**: Early tracks rebuild post-punk and dream-pop samples into R&B; later tracks quote 1980s pop and city pop directly. Borrow the method (one era's texture, another genre's song), not the sample.
+- **Cross-album callbacks**: The final trilogy answers itself: *Take Me Back to LA* replies to *Escape From LA*, and *Hurry Up Tomorrow* ends on a hum recalling the *High For This* intro from *House of Balloons*, closing the loop to the first track. Plant one callback per project, not one per song.
 - **Outro ad-lib dissolve**: Final choruses shed structure into falsetto runs, echoes, and reverb tails, as if the narrator is fading rather than concluding.
 
 ## Analysis & Prompt Blueprint Workflow
@@ -54,7 +58,7 @@ Dark, warm male tenor with a weighty, emotive falsetto that keeps chest resonanc
 1. **Choose the lane first**: Mixtape dark R&B, pop crossover, *After Hours* synthwave, or *Dawn FM* city-pop funk. Do not stack all four.
 2. **Set the narrator**: One confessional antihero, one plainly stated damage for the chorus hook, fragmented sensory verses around it.
 3. **Build the space**: Sparse minor-key loop, sub-bass, drums either submerged half-time or driving four-on-the-floor, upper midrange left empty for the voice.
-4. **Assemble the prompt**: Pair the `Vocal:` descriptor above with `Style:` tempo, era palette, and the front-dry / back-vast reverb contrast.
+4. **Assemble the prompt**: Build `Title` / `Style` / `Vocal` / `Lyrics` in that order: title as the confession, `Style:` with tempo, era palette, and chord loop, the `Vocal:` descriptor above, then lyrics with the plainly stated hook repeated like a mantra.
 
 ## Gotchas
 
