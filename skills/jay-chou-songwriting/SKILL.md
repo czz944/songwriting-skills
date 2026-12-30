@@ -1,0 +1,68 @@
+---
+name: jay-chou-songwriting
+description: Summarize, analyze, and apply Jay Chou's (周杰伦) songwriting techniques, harmony habits, arrangement craft, and hidden musical easter eggs. Use when the user asks to analyze a Jay Chou song, break down his composition/arrangement tricks, write lyrics/melody/chord progressions in a Jay Chou style, or explore musical easter eggs (彩蛋/小巧思) like string counterpoint, panning gags, reversed audio, or lyrical wordplay.
+---
+
+# jay-chou-songwriting
+
+A practical framework for analyzing Jay Chou's composition, harmony, arrangement, and easter-egg craft, and applying those techniques when critiquing songs or generating new song concepts and demos.
+
+## When to Use
+
+- Analyzing how a specific Jay Chou song is written, harmonized, or arranged
+- Summarizing Jay Chou's recurring songwriting habits and musical signatures
+- Discovering or explaining hidden details and easter eggs (小巧思/彩蛋) in his discography
+- Designing a chord progression, melody contour, arrangement blueprint, or lyric-music interaction inspired by his style
+
+## Core Songwriting Techniques
+
+### 1. Harmony & Chord Progressions
+
+- **Classic progressions with twists**: Frequently uses 4-5-3-6-2-5-1, Canon-style descending basslines (C-G/B-Am-Gm7-C7-F), and avoids repetitive raw 1-6-4-5 loops (for example, his debut album *Jay* largely avoided 1-6-4-5 outside *龙卷风*).
+- **11th anticipation on the ii minor chord**: A signature emotional hook in ballads. Uses the 11th note over a minor ii chord as an anticipation note before resolving, creating a tender, yearning pull (*说好不哭* uses this at the end of Verse 1 on "你低着头"的"你").
+- **Secondary dominants & tritone substitution**: Inserts a V7 chord before almost any target chord (5-1 motion, e.g., D7b9 to Gm7 in *说好不哭* intro) and uses bII7 (降2代5 / 三全音代理) in transitions to add sophistication.
+- **Borrowed chords & modulation**: Uses off-key chords (离调) and subtle modulations in pre-choruses and bridges to heighten emotional lift without sounding abrupt.
+- **Jazz tensions & non-functional color**: In experimental tracks like *娘子*, stacks 7th/9th/11th/13th chords, altered dominants (7#9, 7alt), Lydian #11, and m7b5 chords instead of simple triads.
+
+### 2. Melody & Vocal Delivery
+
+- **Weak-beat, conversational chorus entry**: Starts lyrical choruses softly on a weak beat with sparser note density so it feels like quiet confession rather than belting (*说好不哭*, *等你下课*, *听妈妈的话*), making it easy for crowds to sing along.
+- **Pentatonic fusion (中国风)**: Combines traditional Chinese pentatonic melodies (宫商角徵羽) with modern R&B, hip-hop, or jazz harmony, accented by brief guzheng/pipa/erhu timbres rather than heavy-handed decoration.
+- **Voice as an instrument**: Treats vocals as rhythmic or timbral events (whispered dry verses, multi-layered harmonies, nasal or character voices, near-spoken rap).
+- **Anti-repetition flexing**: Occasionally breaks pop symmetry deliberately, such as *乱舞春秋* featuring eight distinct chorus melody phrases without direct repetition.
+
+### 3. Arrangement, Space & Classical Collage
+
+- **Reverb & space as narrative**: Shifts from dry, close-mic verses ("whispering next to the ear") to subtle chorus reverb to expansive bridges/outros.
+- **Found sounds & unconventional percussion**: Layers everyday noises (radio static, chess park chatter, video-game chests, brushes/woodblocks) to establish atmosphere immediately.
+- **Classical & cinematic sampling**: Opens or bridges pop tracks with opera, classical motifs, or dramatic orchestration (*以父之名* Italian prayer and opera aria, *琴伤* blending *Barcarolle* and *Turkish March*, *逆鳞* echoing *Croatian Rhapsody*).
+
+## Signature Micro-Craft & Easter Eggs (写歌小巧思)
+
+Use these concrete archetypes to spot or invent "aha" details where music, lyrics, and production mirror each other:
+
+- **Lyrical-instrumental call and response (音词呼应)**: Let an instrument quietly "answer" the lyric. Example: in *轨迹*, after the line "会不会有人可以明白", the strings echo a descending 5-3-2-1 motif matching the unspoken answer "不会明白".
+- **Literal word-painting & omission (字面静音/留白)**: Drop or silence a note to act out the meaning. Example: in *忍者*, the word "片" in "像一出怀旧的默片" is deliberately left unsung because it is a silent film (默片).
+- **Stereo panning gag (声道彩蛋)**: Match left/right lyric cues to stereo placement. Example: in *免费教学录影带*, "摇滚的节奏在右手，灵魂在左手" pans the corresponding elements to the right and left channels.
+- **Reversed audio secrets (倒放彩蛋)**: Hide a secret phrase in reverse playback. Example: *你听得到* reverses a vocal hum around 2:10 that reveals "只有你能听得到" when played backwards.
+- **Hidden alphabetical/phonetic motifs (隐藏音阶密码)**: Build a hook from an everyday sequence. Example: *反方向的钟* opens with a hummed melody spelling out bopomofo/pinyin initials (b-p-m-f-d-t-n-l-g-k-h).
+- **Rhyme-break emotional twist (破韵制造遗憾)**: Keep a tight rhyme scheme and break it on the final line to create an awkward, bittersweet smile. Example: *晴天* rhymes with "-ian" throughout, then switches to "拜拜" on the final phrase instead of "再见", sounding casual yet heartbroken.
+- **Character voices & ambient skits (现场采音与彩蛋对话)**: Insert candid studio talk or street recordings (*乱舞春秋* ordering chicken cutlet rice mid-recording; *将军* Taipei Youth Park chess elders and nasal-sung line; *爱在西元前* raw demo radio intro and four distinct Jay vocal layers in the final chorus).
+- **Self-referential universe (作品互文与再创作)**: Reuse motifs, demos, or lyric imagery across albums (*手写的从前* weaves callbacks to earlier songs; *威廉古堡* drops *斗牛*'s rap; *听爸爸的话* quotes *说好的幸福呢* and *枫*; *彩虹* repurposes *First Kiss* from *不能说的秘密*).
+
+## Analysis & Creation Workflow
+
+1. **Identify the goal**: Determine whether the user wants a song teardown, a curated list of tricks/easter eggs, or a blueprint for writing an original song in this style.
+2. **Audit across 4 layers**: Break down the piece or design by:
+   - Harmony (key, chord progression, borrowed/secondary dominant chords, ii-chord 11th anticipation)
+   - Melody & rhythm (pentatonic vs. diatonic, weak-beat entry, syncopation, phrasing density)
+   - Arrangement & sound design (space/reverb shift, core instruments, classical/ambient touches)
+   - Micro-craft / easter egg (at least one deliberate lyric-music interplay)
+3. **Explain the "why"**: For every musical technique or egg, state the emotional or narrative effect it creates rather than just naming music-theory jargon.
+4. **Stay concrete**: Anchor observations with exact timestamps, lyric lines, scale degrees, or chord symbols when confirmed. When creating a new song idea, output a compact blueprint with a suggested chord loop, vocal entry feel, arrangement arc, and 1 to 2 original easter-egg hooks.
+
+## Gotchas
+
+- **Do not invent unverified easter eggs or music theory**: Fan lore around Jay Chou is full of unverified rumors. Only cite exact timestamps, chord names, or hidden-audio claims you have verified or clearly label fan interpretations as theories.
+- **Avoid piling every trick into one song**: His ballads stay restraint-first (piano + strings + subtle anticipation note), while his theatrical tracks (*以父之名*, *乱舞春秋*) handle dense layers and skits. Match technique density to song mood.
+- **Distinguish composition from lyricist contributions**: Note when cleverness comes from lyricists (for example, Vincent Fang's imagery or Huang Junlang's concepts) versus Jay's melody, harmony, and production choices.
