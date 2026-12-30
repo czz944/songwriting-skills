@@ -22,6 +22,7 @@
 | `james-blunt-style` | James Blunt（詹姆斯·布朗特） | 高男高音脆弱破音、气声叙事主歌、钢琴民谣流行、无解式结尾 |
 | `chris-brown-style` | Chris Brown（克里斯·布朗） | 轻抒情男高音、假声当主声区、五声音阶转音、舞蹈型 R&B |
 | `ed-sheeran-style` | Ed Sheeran（黄老板） | 温暖轻男高音、说唱密度主歌、民谣圣歌副歌、loop pedal 一人乐队 |
+| `charlie-puth-style` | Charlie Puth（断眉） | 轻男高音无缝假声翻转、绝对音感人声堆叠、爵士和声进流行、anti-drop 副歌 |
 
 ### 作词
 
@@ -46,7 +47,7 @@
 一首歌拆成三层，各选一个技能叠加，不要让 agent 随机挑：
 
 - **作词层**：方文山 / 林夕 / 黄俊郎 / 李宗盛（作词）
-- **作曲演唱层**：周杰伦 / 林俊杰 / 李宗盛（创作）/ 陈奕迅 / 任贤齐 / 中岛美雪 / The Weeknd / Justin Bieber / Bruno Mars / James Blunt / Chris Brown / Ed Sheeran
+- **作曲演唱层**：周杰伦 / 林俊杰 / 李宗盛（创作）/ 陈奕迅 / 任贤齐 / 中岛美雪 / The Weeknd / Justin Bieber / Bruno Mars / James Blunt / Chris Brown / Ed Sheeran / Charlie Puth
 - **编曲层**：跟随作曲演唱层技能里的编曲小节
 
 例如：方文山式意象写词 + 周杰伦式和声与编曲；林夕式克制写词 + 陈奕迅式演唱处理。分析已有歌曲时同理，先分清哪一层是谁的，再下结论。
