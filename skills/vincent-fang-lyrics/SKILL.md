@@ -68,3 +68,12 @@ A practical craft guide distilled from Vincent Fang's (方文山) interviews, "�
 - **Avoid opaque footnotes**: If a listener cannot feel the line without looking up a poem, lighten the allusion.
 - **Keep verses restrained**: Save the sharpest转品 or personification for 1 or 2 showcase lines per section; forcing every line to twist makes the lyric exhausting to sing.
 - **Separate lyrics from music**: Credit melody counterpoint, chord tension, or stereo gags to the composer/arranger rather than mixing them into lyric rules.
+
+## 访谈心得 (圆桌武侠派 / 杨澜华语音乐文学盛典, 2026-12-30 用户提供抖音核对)
+
+- **歌词跟音乐结合才有生命**: 歌词和诗不一样, 有视觉的结构, 必须为旋律服务; 先听到旋律还是反过来, 流程可以不同, 结合点不能缺。
+- **情感的最大公约数**: 最多数人会遇到的情感状态, 最适合写成流行音乐。题材先过这一关, 再谈个人表达。
+- **人称代词代入感**: 人称代词在歌词里会产生情感的代入感, 听众觉得在唱我们的故事。副歌必须有人称落点。
+- **器物细微处入词**: 常常从一个器物、很细微的地方入手, 特别是动词词组的搭配 (如打捞月色一类动宾错位)。先找器物, 再配非常规动词。
+- **三字排比密度**: 三惹、三等、三跟、三如这类同字领起的排比, 是把修辞密度拉满的招牌手法; 一首歌里集中用在一处, 不通篇滥用。
+- **演绎法对归纳法**: 人的创作是演绎法, 长出一条枝线、顺着意愿连到意外连接; AI 是归纳法, 规律学得很漂亮但像佛、没有那条枝线, 歌容易流传不下来。写词时主动留一个意外连接, 不要全按规律走。
