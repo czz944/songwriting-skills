@@ -19,6 +19,7 @@
 | `the-weeknd-style` | The Weeknd（盆栽哥） | 有重量的假声、暗黑小调 R&B、80 年代合成器流行、电影感混响 |
 | `justin-bieber-style` | Justin Bieber（贾斯汀·比伯） | 轻抒情男高音、气声 R&B 咬字、胸声假声无缝翻转、四和弦循环 |
 | `bruno-mars-style` | Bruno Mars（火星哥） | 明亮高音男高音、律动优先的 funk、现场乐队 pocket、复古灵魂乐 |
+| `james-blunt-style` | James Blunt（詹姆斯·布朗特） | 高男高音脆弱破音、气声叙事主歌、钢琴民谣流行、无解式结尾 |
 
 ### 作词
 
@@ -43,7 +44,7 @@
 一首歌拆成三层，各选一个技能叠加，不要让 agent 随机挑：
 
 - **作词层**：方文山 / 林夕 / 黄俊郎 / 李宗盛（作词）
-- **作曲演唱层**：周杰伦 / 林俊杰 / 李宗盛（创作）/ 陈奕迅 / 任贤齐 / 中岛美雪 / The Weeknd / Justin Bieber / Bruno Mars
+- **作曲演唱层**：周杰伦 / 林俊杰 / 李宗盛（创作）/ 陈奕迅 / 任贤齐 / 中岛美雪 / The Weeknd / Justin Bieber / Bruno Mars / James Blunt
 - **编曲层**：跟随作曲演唱层技能里的编曲小节
 
 例如：方文山式意象写词 + 周杰伦式和声与编曲；林夕式克制写词 + 陈奕迅式演唱处理。分析已有歌曲时同理，先分清哪一层是谁的，再下结论。
