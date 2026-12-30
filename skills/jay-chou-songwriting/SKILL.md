@@ -160,6 +160,14 @@ Use these concrete archetypes to spot or invent "aha" details where music, lyric
 - **不炫技娓娓道来**: 演唱无复杂唱腔无强烈波动, 真切深情讲故事; 副歌和声自己叠几轨人声当乐器。词层: 抽象转具象 (一盏离愁、一壶漂泊对仗), 歌名非词牌是自创组合, "酒暖回忆思念瘦"化李清照, 见 `vincent-fang-lyrics`。
 - **Credit 分层**: 词方文山, 曲周杰伦, 编曲林迈可。
 
+## Song-Anchored Distillation: 《七里香》(2004, 《七里香》)
+
+- **不是中国风, 是田园诗意抒情**: 继《东风破》热潮后回归田园, 东方气息抒情摇滚, 不进中国风选型表。借方法: 同一团队换气质时靠题材与配器, 不靠换人。
+- **以诗作词**: 歌词本标注不是"词"而是"诗", 方文山首次以作诗方式写词, 致敬席慕蓉同名诗集, 写了两版才定。周杰伦自述用诗作曲是另一种挑战。意象堆叠 (麻雀、雨水、蝴蝶) 寄情于物不落痕迹, 词层见 `vincent-fang-lyrics`。
+- **前奏即记忆点**: 风声、钟声、琴声层层叠起, 简单和弦循环变幻丰富旋律。钟兴民编曲本质是吉他贝斯鼓三件套, 弦乐成点睛之笔, 细腻大方不抢戏。
+- **演唱会收尾曲逻辑**: 多年以此曲收尾, 因"把永远爱你写进诗的结尾"一句。写一首能当仪式收尾的歌: 结尾句要能被全场接唱且点题。
+- **Credit 分层**: 诗方文山, 曲周杰伦, 编曲钟兴民, 合声编写周杰伦。
+
 ## Gotchas
 
 - **Do not invent unverified easter eggs or music theory**: Fan lore around Jay Chou is full of unverified rumors. Only cite exact timestamps, chord names, or hidden-audio claims you have verified or clearly label fan interpretations as theories.
