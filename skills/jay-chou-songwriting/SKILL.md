@@ -75,6 +75,27 @@ Use these concrete archetypes to spot or invent "aha" details where music, lyric
 3. **Explain the "why"**: For every musical technique or egg, state the emotional or narrative effect it creates rather than just naming music-theory jargon.
 4. **Stay concrete**: Anchor observations with exact timestamps, lyric lines, scale degrees, or chord symbols when confirmed. When creating a new song idea or AI prompt, pair the `Vocal:` descriptor block with a compact `Style:` prompt and 1 to 2 original easter-egg hooks.
 
+## 中国风选型与防混规则 (先读这节, 再读单曲小节)
+
+下面八首中国风单曲小节是八条不同路线, 不是一套可叠加的说法。写中国风时先按气质选一首作主锚, 编曲路线、五声纯度、转调口径全跟主锚走; 其余七首只借单点手法 (如一个意象法、一个唱腔点), 不借整套配器。混搭整套路线会写成四不像。
+
+| 气质 | 主锚 | 编曲路线 | 五声/转调口径 |
+|---|---|---|---|
+| 立规矩、跨代传唱 | 《东风破》 | 钢琴加 R&B 电鼓, 古筝过场 | 五声加 5% fa/si 装饰音 |
+| 凄美、词先行 | 《发如雪》 | 虚拟乐器克制, 西洋律动支配 | 纯五声, 向下加宽 |
+| 精致、器物定情 | 《青花瓷》 | 真乐器靠前, 电吉他只铺底 | 纯五声配五声和声, 末段升半调 |
+| 书法、戏腔 | 《兰亭序》 | 二胡领奏副歌旋律, 钢琴铺底 | 纯五声跨两八度, 末遍不转调 |
+| 现代古代对照 | 《雨下一整晚》 | 前半吉他 R&B, 后半民乐翻面 | 旋律不断, 配器唱腔同换 |
+| 苍凉、史诗感 | 《烟花易冷》 | 减法, 吉他钢琴近一分钟 | a 小调, 副歌尾音拖两拍 |
+| 江湖、群像 | 《红尘客栈》 | 四平八稳, 轻鼓引路, 间奏巴乌 | 平静编曲对纷乱题材 |
+| 文人、离别 | 《天涯过客》 | 弦乐合成器加民乐气势 | 旋律淡编曲浓, 段落通韵 |
+
+防混三条:
+
+- 一首歌只选一条编曲路线。虚拟克制、真乐器靠前、减法、民乐全开四条路线互斥, 选定后不再从别的小节搬配器。
+- 五声默认纯 (不用 fa/si)。装饰音只在《东风破》路线下用, 且比例约 5%。
+- 转调只选一种: 升半调收尾 (青花瓷) 或不转调收尾 (兰亭序), 动笔前定, 不中途改。
+
 ## Song-Anchored Distillation: 《发如雪》(2005, 《十一月的萧邦》)
 
 - **先有词后有曲的唯一中国风**: 方文山先写好词, 周杰伦约两小时谱曲, 是两人中国风合作中仅有的一首先词后曲。借方法: 词先行时先定最有记忆点的意象句, 段落按可入乐的结构切分, 再让旋律服务文字的故事连贯性。词层细节见 `vincent-fang-lyrics`。
