@@ -58,6 +58,7 @@ description: 歌词审查。审查一首新写或改写的歌词有没有口水�
 
 ## Gotchas
 
+- **Rules are defaults, not cages**: These checks block lazy defaults (cliches, slogan repetition, spoken-character transcription), not intentional choices. When the user explicitly asks for a colloquial Cantonese song, a slogan hook, a市井 street-level theme, or a conceptual title, the user's direction wins and the corresponding check is waived for that song. Flag the tradeoff once, then write it their way. A rule broken on purpose with a reason is style; the same thing by default is a flaw.
 - **审查要诚实**：有口水味就直说并指出哪句，不护短、不辩解。用户两次直说太口水后才改，是审查失职。
 - **不许只夸不挑**：审查的价值在挑毛病；确实没问题也要说明查过哪几项。
 - **改版保留骨架**：除非骨架本身有问题，修订只动有问题的句子，不整首推倒让用户重新验收。
