@@ -92,3 +92,12 @@ Warm, rich Mandopop/Cantopop male baritone-tenor with grounded low-larynx chest 
 - **Do not over-stylize with heavy R&B runs**: Over-singing breaks the speech-like honesty that makes Eason Chan's ballads hit emotionally.
 - **Do not invent unverified vocal stats or studio easter eggs**: Stick to confirmed credits and audible musical choices rather than unverified fan trivia.
 - **Avoid blaming or crediting the singer for everything**: Clearly separate Eason's vocal interpretation from the melody (e.g., Christopher Chak), lyrics (Lin Xi), and arrangement (Po Chen / C.Y. Kong).
+
+## 深度补充: 本人访谈与合作者观察 (2026-12-30 按蒸馏深度标准加强)
+
+- 小时候讨厌自己的名字, 自认随波逐流跟大队走, 不想突出; 对音乐严肃对自己挑剔, 发脾气原因都是自己, 唱不好下台不讲话。
+- 同一首歌每次唱出不同感情是经纪人观察的厉害处; 状态决定安可。
+- 把清水变鸡汤: 陈小霞评十年本非她出彩作, 他唱成经典; 尊重创作者专业, 词曲人都想把作品交给他。
+- 看歌词像看文章看诗, 不设特定风格; 好久不见是想着张国荣唱的暗地致敬。
+- 吸收型歌手: 聪明接下创作者的球像黑洞吸收再转换成自己的, 合作几乎不修改。
+- 东西都在歌里, old school 不爱社群媒体。
