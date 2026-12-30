@@ -84,6 +84,14 @@ Use these concrete archetypes to spot or invent "aha" details where music, lyric
 - **意象造词与化典并行**: "狼牙月""前世柜""缘字诀"是方文山原创造词, "伊人"出《诗经·蒹葭》, 歌名化李白"朝如青丝暮成雪", 化蝶与"本来无一物"收束两世错过。造词负责新鲜感, 典故负责厚度, 比例约对半。
 - **Credit 分层**: 词方文山, 曲周杰伦, 编曲林迈可。雨声刀声与古筝克制是编曲层, 五声向下加宽与三种唱腔是曲唱层, 意象系统是词层。
 
+## Song-Anchored Distillation: 《青花瓷》(2007, 《我很忙》)
+
+- **五声旋律配五声和声**: 全曲旋律只用 do re mi sol la 五个音, 和声也按五声编写, 结构 ABABB, 主副歌各八小节, 最后一段副歌升半调推向高潮。没有一丝多余的音: 严谨逻辑本身就是记忆点。2008 年金曲奖最佳作曲、最佳作词、最佳年度歌曲。
+- **民族乐器靠前, 西洋乐器靠后**: 钟兴民编曲, 琵琶、古筝、横笛、洞箫、响板、钹、串铃全部真乐器录制, 电吉他是配唱部分唯一的西洋乐器且只做暖色铺底。副歌横笛主、古筝辅、弦乐衬底, 结尾古筝 solo 收束。与《发如雪》的虚拟乐器克制路线正好对照: 这首靠真录制的远近虚实。
+- **器物定情, 错位取色**: 歌名定青花瓷, 副歌的颜色却取汝窑天青色, 化"雨过天青云破处"。"天青色等烟雨, 而我在等你"双"等"对仗: 天青要等雨停才出现, 人也要等, 等待的无奈被写成自然规律。借方法: 选一件传世器物定题, 核心意象从它的邻近器物里偷, 错位才有新鲜感。
+- **修辞密度**: 类迭连用三个"惹"让芭蕉门环活过来, 转化把美拟物成一缕飘散, 譬喻把千年秘密比作绣花针落地。词层细节见 `vincent-fang-lyrics`。
+- **Credit 分层**: 词方文山, 曲周杰伦, 编曲钟兴民。编曲是二度创作: 同一旋律换配器, 情绪截然不同, 写中国风先定编曲的远近虚实再定乐器清单。
+
 ## Gotchas
 
 - **Do not invent unverified easter eggs or music theory**: Fan lore around Jay Chou is full of unverified rumors. Only cite exact timestamps, chord names, or hidden-audio claims you have verified or clearly label fan interpretations as theories.
