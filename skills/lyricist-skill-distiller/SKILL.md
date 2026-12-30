@@ -1,7 +1,6 @@
 ---
 name: lyricist-skill-distiller
-description: Research and distill a lyricist's or song lyric's creative inspiration, writing techniques, rhetorical devices, imagery systems, and clever wordplay (创作灵感、创作手法、创作巧思) into a reusable SKILL.md. Use when the user gives a lyricist name (such as 方文山, 林夕, 黄伟文, 李宗盛, 黄俊郎), a specific song title (such as 发如雪, 青花瓷, 富士山下), or asks to turn a lyricist/lyric style into a skill.
-allowed-tools: google skills
+description: Research and distill a lyricist's or song lyric's creative inspiration, writing techniques, rhetorical devices, imagery systems, and clever wordplay (创作灵感、创作手法、创作巧思) into a reusable SKILL.md. Use only when the user explicitly asks to distill, create, or save a reusable lyricist skill (from a lyricist name such as 方文山, 林夕, 黄伟文, 李宗盛, 黄俊郎, or from a representative song such as 发如雪, 青花瓷, 富士山下). For ordinary lyric analysis or writing in an existing lyricist's style, use that lyricist's skill instead, not this distiller.
 ---
 
 # lyricist-skill-distiller
@@ -16,7 +15,9 @@ A meta-skill that researches a lyricist or signature song's lyric craft, extract
 
 ## Workflow
 
-### Step 1: Identify Scope & Target Name
+### Step 1: Check Existing Skills, Then Identify Scope & Target Name
+
+Before drafting, check the skills that already exist in the target collection (for example the `skills/` directory of the songwriting-skills repository). Decide up front whether this is a new skill, an update to an existing lyricist skill, or material to merge into one. If a song-anchored request belongs to a lyricist who already has a skill, prefer updating that skill over creating a near-duplicate, and say which route you chose.
 
 Determine whether the input is:
 - **Lyricist-wide**: Distill recurring signatures across 4 to 6 representative songs.
@@ -54,6 +55,7 @@ Structure the generated skill cleanly (under 500 lines, imperative voice, no em-
 - Save the generated skill directly via the skill-saving tool unless the user asked only for preview text.
 - If a skill with the chosen name already exists (`already_exists`), do not overwrite automatically. Tell the user and ask whether to update the existing skill or pick a new name.
 - If the user also wants to share the skill with other agents or upload it to GitHub, provide the complete `SKILL.md` in a clean Markdown code block (path convention: `skills/<skill-name>/SKILL.md`).
+- Before finishing, validate the result: frontmatter `name` matches the directory name, the `description` triggers on the intended requests without colliding with existing lyricist skills, no section is empty, and lyric craft stays separated from composition and arrangement. When the skill lands in a repository, update the README index in the same change.
 
 ## Gotchas
 

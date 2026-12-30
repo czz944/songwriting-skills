@@ -1,6 +1,6 @@
 ---
 name: miyuki-nakajima-style
-description: Analyze, direct, and generate songs or AI music prompts in the style of Miyuki Nakajima (中岛美雪), covering her grounded chest-dominant alto/mezzo voice, shifting breathy-to-powerful storytelling, timeless melodies adapted into 70+ Mandopop/Cantopop classics (漫步人生路, 容易受伤的女人, 伤心太平洋, 最初的梦想, 原来你也在这里), and grand Ichizo Seo (濑尾一三) orchestral/folk-rock arrangements. Use when the user asks to analyze her songwriting, Japanese/Chinese adaptation pairings, or build a Vocal/Style prompt inspired by her.
+description: Analyze, direct, and generate songs or AI music prompts in the style of Miyuki Nakajima (中岛美雪), covering her grounded chest-dominant alto/mezzo voice, shifting breathy-to-powerful storytelling, timeless melodies widely adapted into Mandopop/Cantopop (by common counts, 70+ of her songs have 130+ Chinese-language versions, including 漫步人生路, 容易受伤的女人, 伤心太平洋, 最初的梦想, 原来你也在这里), and grand Ichizo Seo (濑尾一三) orchestral/folk-rock arrangements. Use when the user asks to analyze her songwriting, Japanese/Chinese adaptation pairings, or build a Vocal/Style prompt inspired by her.
 ---
 # miyuki-nakajima-style
 
@@ -28,7 +28,7 @@ Rich, grounded Japanese/East Asian female alto-mezzo with strong warm chest reso
 ## Core Songwriting & Harmony
 
 - **Cross-genre melodic freedom**: Blends folk, pop, rock, and enka contours naturally while keeping phrases memorable, balanced, and deeply singable (*時代*, *わかれうた*, *糸*).
-- **Enduring cross-language singability**: Her melodies are sturdy enough to carry radically different lyric moods across languages, inspiring over 70 Chinese hits including *漫步人生路* (*ひとり上手*), *容易受伤的女人* (*ルージュ*), *伤心太平洋* (*幸せ*), *天涯* (*竹の歌*), *最初的梦想*, *原来你也在这里* (*愛される花 愛されぬ花*), and *明天过后* (*糸*).
+- **Enduring cross-language singability**: Her melodies are sturdy enough to carry radically different lyric moods across languages, with, by common counts, over 70 songs adapted into 130+ Chinese-language versions, including *漫步人生路* (*ひとり上手*), *容易受伤的女人* (*ルージュ*), *伤心太平洋* (*幸せ*), *天涯* (*竹の歌*), *最初的梦想* (*銀の龍の背に乗って*), *原来你也在这里* (*愛される花 愛されぬ花*), and 任贤齐's *明天过后* (*糸*, not the unrelated 张杰 song of the same title).
 - **Minor-to-major resilience**: Balances austere, sorrowful verse melodies with open, soaring, life-affirming chorus arcs that feel weathered yet hopeful.
 
 ## Arrangement, Instruments & Space

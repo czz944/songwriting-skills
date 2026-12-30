@@ -1,7 +1,6 @@
 ---
 name: singer-skill-distiller
-description: Research and distill a singer's or singer-songwriter's vocal timbre, singing habits, songwriting/harmony style, arrangement signatures, and musical easter eggs (音色唱法、作曲和声、编曲配器、写歌小巧思) into a reusable SKILL.md, including AI music prompt templates. Use when the user gives a singer name (such as 周杰伦, 林俊杰, 陈奕迅, 陶喆, 王菲, 邓紫棋), a specific song title, or asks to turn a singer's musical style into a reusable skill.
-allowed-tools: google skills
+description: Research and distill a singer's or singer-songwriter's vocal timbre, singing habits, songwriting/harmony style, arrangement signatures, and musical easter eggs (音色唱法、作曲和声、编曲配器、写歌小巧思) into a reusable SKILL.md, including AI music prompt templates. Use only when the user explicitly asks to distill, create, or save a reusable singer skill (from a singer name such as 周杰伦, 林俊杰, 陈奕迅, 陶喆, 王菲, 邓紫棋, or from a representative song). For ordinary song analysis, songwriting, or AI music prompts in an existing artist's style, use that artist's skill instead, not this distiller.
 ---
 # singer-skill-distiller
 
@@ -15,7 +14,9 @@ A meta-skill that researches a singer or singer-songwriter's vocal identity, com
 
 ## Workflow
 
-### Step 1: Identify Scope & Target Name
+### Step 1: Check Existing Skills, Then Identify Scope & Target Name
+
+Before drafting, check the skills that already exist in the target collection (for example the `skills/` directory of the songwriting-skills repository). Decide up front whether this is a new skill, an update to an existing artist skill, or material to merge into one. If a song-anchored request belongs to an artist or lyricist who already has a skill, prefer updating that skill over creating a near-duplicate, and say which route you chose.
 
 Determine whether the input is:
 - **Artist-wide**: Distill recurring vocal, composition, and arrangement signatures across 4 to 6 representative tracks.
@@ -55,6 +56,7 @@ Structure the generated skill cleanly (under 500 lines, imperative voice, no em-
 - Save the generated skill directly via the skill-saving tool unless the user only asked for preview text.
 - If a skill with the chosen name already exists (`already_exists`), do not overwrite automatically. Tell the user and ask whether to update the existing skill or pick a new name.
 - If the user also wants to share the skill with other agents or upload it to GitHub, provide the complete `SKILL.md` in a clean Markdown code block (path convention: `skills/<skill-name>/SKILL.md`).
+- Before finishing, validate the result: frontmatter `name` matches the directory name, the `description` triggers on the intended requests without colliding with existing artist skills, no section is empty, and credits stay separated. When the skill lands in a repository, update the README index in the same change.
 
 ## Gotchas
 
