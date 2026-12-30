@@ -50,6 +50,7 @@ A practical craft guide distilled from Jonathan Lee's (李宗盛) lyric worldvie
 
 ## Gotchas
 
+- **Cantonese lyrics use written register, not spoken transcription**: Cantopop convention writes lyrics in standard written Chinese and sings them in Cantonese. Never write 嘅 (use 的), 咗 (了), 喺 (在), 佢 (他), 系 (是, 系咪 becomes 是否), 而家 (现在), 仲 (还), 乜 (什么), 啲/咁 (点/这样), 哋 (我们), 嚟 (来), or sentence-final particles 喇/晒. A page full of spoken characters reads like a chat log, not a lyric. A few identity characters may appear sparingly for flavor (唔, 冇, 谂, 嗰, 瞓, 攰), never densely. Check every Cantonese draft against this list before delivering.
 - **Do not confuse raw honesty with cynicism**: Behind the self-deprecation lies deep warmth and compassion for ordinary people.
 - **Avoid ornate imagery**: Classic rain/moon/porcelain elegance belongs to Vincent Fang; Jonathan Lee hits through plainspoken psychological truth.
 - **Do not quote full copyrighted lyrics**: Cite only brief illustrative lines when explaining techniques.

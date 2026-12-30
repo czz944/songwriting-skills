@@ -63,6 +63,7 @@ A practical craft guide distilled from Vincent Fang's (方文山) interviews, "�
 
 ## Gotchas
 
+- **Cantonese lyrics use written register, not spoken transcription**: Cantopop convention writes lyrics in standard written Chinese and sings them in Cantonese. Never write 嘅 (use 的), 咗 (了), 喺 (在), 佢 (他), 系 (是, 系咪 becomes 是否), 而家 (现在), 仲 (还), 乜 (什么), 啲/咁 (点/这样), 哋 (我们), 嚟 (来), or sentence-final particles 喇/晒. A page full of spoken characters reads like a chat log, not a lyric. A few identity characters may appear sparingly for flavor (唔, 冇, 谂, 嗰, 瞓, 攰), never densely. Check every Cantonese draft against this list before delivering.
 - **Do not pile up archaic words without a story**: Hollow four-character clichés sound like costume-drama filler. Every classical image must serve the narrator's real emotion.
 - **Avoid opaque footnotes**: If a listener cannot feel the line without looking up a poem, lighten the allusion.
 - **Keep verses restrained**: Save the sharpest转品 or personification for 1 or 2 showcase lines per section; forcing every line to twist makes the lyric exhausting to sing.

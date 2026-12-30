@@ -57,6 +57,7 @@ A practical craft guide distilled from Huang Junlang's (黄俊郎 / Alang) inter
 
 ## Gotchas
 
+- **Cantonese lyrics use written register, not spoken transcription**: Cantopop convention writes lyrics in standard written Chinese and sings them in Cantonese. Never write 嘅 (use 的), 咗 (了), 喺 (在), 佢 (他), 系 (是, 系咪 becomes 是否), 而家 (现在), 仲 (还), 乜 (什么), 啲/咁 (点/这样), 哋 (我们), 嚟 (来), or sentence-final particles 喇/晒. A page full of spoken characters reads like a chat log, not a lyric. A few identity characters may appear sparingly for flavor (唔, 冇, 谂, 嗰, 瞓, 攰), never densely. Check every Cantonese draft against this list before delivering.
 - **Do not confuse gloomy adjectives with gothic storytelling**: Writing "dark, blood, night, fate" without a plot spine or visual prop feels generic. Build real scenes and a reversal.
 - **Avoid lecturing with art or mystery trivia**: Every reference (Magritte, Dalí, Holmes, *The Godfather*) should spark an immediate image or joke, not read like an encyclopedia entry.
 - **Keep Huang Junlang distinct from Vincent Fang**: Fang favors classical Song Ci imagery, rain/porcelain motifs, and subtle verbal grace (转品); Huang favors Western cinema, painting/sculpture nods, mystery plots, role-play, and sharp comic-tragic contrast.
