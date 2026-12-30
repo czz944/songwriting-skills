@@ -64,3 +64,14 @@ Structure the generated skill cleanly (under 500 lines, imperative voice, no em-
 - **Verify music theory and easter eggs**: Fan lore contains many unverified claims about timestamps, chords, and hidden audio. Only include confirmed details, or label debated readings clearly.
 - **Describe vocal traits, not just names**: For AI music prompts, concrete descriptors (husky, slightly nasal, airy falsetto, relaxed phrasing, close-mic dry verse) produce better results and avoid platform artist-name filters.
 - **Avoid quoting full copyrighted lyrics**: Reference only brief phrases when illustrating vocal delivery or lyric-music interplay.
+
+## 蒸馏深度标准 (2026-12-30 用户定)
+
+蒸馏一个歌手或作词人, 必须对他足够了解, 不能只靠作品列表和二手乐评拼凑。成稿前必须查齐四类材料, 缺哪类在报告里明说:
+
+1. **本人访谈/讲座/自述**: 创作流程、心得、技巧、信条 (如林夕书展讲座、方文山盛典访谈)。本人原话优先于乐评转述。
+2. **代表作深挖**: 至少 4-6 首, 拆手法不只列歌名; 单曲蒸馏拆调性/速度/核心乐器/人声位置/亮点。
+3. **合作者与 credit 分层**: 词/曲/编/制作分开, 不把搭档的手艺算到本人头上。
+4. **人生与时代语境**: 出道、转折、低谷、时代位置, 只写已证实的, 传闻标注未证实。
+
+查不到访谈的艺人, 技能里写明材料边界, 不编造心得。用户提供抖音/访谈链接时, 先解析核对字幕再入技能, 注明来源。
