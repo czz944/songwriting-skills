@@ -67,6 +67,7 @@ A practical craft guide distilled from Wyman Wong's (黄伟文) signature Canton
 
 ## Gotchas
 
+- **Cantonese lyrics use written register, not spoken transcription**: Cantopop convention writes lyrics in standard written Chinese and sings them in Cantonese. Never write 嘅 (use 的), 咗 (了), 喺 (在), 佢 (他), 系 (是, 系咪 becomes 是否), 而家 (现在), 仲 (还), 乜 (什么), 啲/咁 (点/这样), 哋 (我们), 嚟 (来), or sentence-final particles 喇/晒. A page full of spoken characters reads like a chat log, not a lyric. A few identity characters may appear sparingly for flavor (唔, 冇, 谂, 嗰, 瞓, 攰), never densely. Check every Cantonese draft against this list before delivering.
 - **Keep Wyman Wong distinct from Lin Xi**: Lin Xi is inward, Buddhist, image-led restraint; Wyman is outward, city-surface, narrative, wry, and cruel-tender. Two 伟文, opposite directions; do not blend them into one generic Hong Kong lyricist.
 - **Do not invent addressees**: Famous songs attract gossip about who they were written for (最佳损友, 夕阳无限好 is Lin Xi's, not his). Label unconfirmed readings as rumor.
 - **Cruelty needs tenderness underneath**: Pure spite reads as the early revenge mode only; the mature signature is stripping illusions in order to console.

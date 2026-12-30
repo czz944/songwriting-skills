@@ -59,6 +59,7 @@ Structure the generated skill cleanly (under 500 lines, imperative voice, no em-
 
 ## Gotchas
 
+- **Cantonese lyrics use written register, not spoken transcription**: Cantopop convention writes lyrics in standard written Chinese and sings them in Cantonese. Never write 嘅 (use 的), 咗 (了), 喺 (在), 佢 (他), 系 (是, 系咪 becomes 是否), 而家 (现在), 仲 (还), 乜 (什么), 啲/咁 (点/这样), 哋 (我们), 嚟 (来), or sentence-final particles 喇/晒. A page full of spoken characters reads like a chat log, not a lyric. A few identity characters may appear sparingly for flavor (唔, 冇, 谂, 嗰, 瞓, 攰), never densely. Check every Cantonese draft against this list before delivering.
 - **Verify allusions and origin stories**: Fan analyses often over-interpret or invent historical allusions. Only state backstories or literary citations supported by interviews, liner notes, or reliable commentary; label debatable readings as common interpretations.
 - **Avoid quoting full copyrighted lyrics**: Quote only brief illustrative phrases (a single line or a few words) needed to explain a technique, never full songs.
 - **Distill transferable craft, not just trivia**: Every biography fact or song anecdote should connect to a concrete writing rule another agent can apply when analyzing or drafting new lyrics.

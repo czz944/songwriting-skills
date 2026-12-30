@@ -58,6 +58,7 @@ A practical craft guide distilled from Lin Xi's (林夕 / Albert Leung) intervie
 
 ## Gotchas
 
+- **Cantonese lyrics use written register, not spoken transcription**: Cantopop convention writes lyrics in standard written Chinese and sings them in Cantonese. Never write 嘅 (use 的), 咗 (了), 喺 (在), 佢 (他), 系 (是, 系咪 becomes 是否), 而家 (现在), 仲 (还), 乜 (什么), 啲/咁 (点/这样), 哋 (我们), 嚟 (来), or sentence-final particles 喇/晒. A page full of spoken characters reads like a chat log, not a lyric. A few identity characters may appear sparingly for flavor (唔, 冇, 谂, 嗰, 瞓, 攰), never densely. Check every Cantonese draft against this list before delivering.
 - **Do not turn philosophy into lectures**: A cold maxim feels preachy unless anchored in wet rain, a worn coat, or a shaking breath. Always earn the insight through scene detail.
 - **Keep Lin Xi distinct from Vincent Fang and Huang Junlang**: Vincent Fang builds classical visual montage (转品/中国风/宋词意象); Huang Junlang stages theatrical mystery plots, gothic rituals, and comic-tragic personas; Lin Xi writes cool, intimate psychological observation shaped by impermanence and everyday urban life.
 - **Avoid quoting full copyrighted lyrics**: Cite only brief illustrative lines when explaining a technique.
