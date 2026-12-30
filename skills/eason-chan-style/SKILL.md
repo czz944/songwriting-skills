@@ -53,6 +53,40 @@ Warm, rich Mandopop/Cantopop male baritone-tenor with grounded low-larynx chest 
 3. **Layer arrangement patiently**: Start with piano and light classical guitar; introduce cool strings and gentle rhythm section in Verse 2 / Chorus; hold the widest dynamic swell for the final chorus.
 4. **Assemble the prompt**: Pair concrete `Vocal:` descriptors above with `Style:` tempo, key, piano-and-strings instrumentation, and restrained reverb progression.
 
+## 五首单曲选型 (先读这节, 再读单曲小节)
+
+五首同属 2005-2006 新艺宝时期, 词分两家: 黄伟文三首 (葡萄成熟时、落花流水、最佳损友), 林夕两首 (富士山下、夕阳无限好, 词层交叉引用 `lin-xi-lyrics`; 黄伟文暂无独立技能, 手法记在本节)。共同主题是放下, 但放下的对象不同, 写歌先选对象再选歌: 放下执念选富士山下, 放下结果选葡萄成熟时, 放下同行选落花流水, 放下友情选最佳损友, 放下时光选夕阳无限好。陈奕迅的唱法共通点是低音叙事、情绪压住不喊, 把劝慰唱成老友耳语; 区别在每首的劝慰姿态。
+
+## Song-Anchored Distillation: 《葡萄成熟时》(2005, 《U87》)
+
+- **玩物四部曲首部 (美酒)**: 黄伟文以种葡萄酿酒喻经营爱情与人生, 倾尽全力灌溉可能只剩枯枝, 仍要静候与接受; 错过春天, 把辛酸酿成红酒一醉自救。
+- **温柔口吻说残酷话**: 句句理性劝慰, 句句拆穿; 不追求廉价伤感, 升华成人生智慧。季节锚点开篇 (差不多冬至), 歌因此成了冬至电子汤圆。
+- **Credit**: 词黄伟文, 曲 Vincent Chow 与 Anfernee Cheung, 编曲陈伟文, 制作梁荣骏。低音故事感诠释, 无激烈起伏。
+
+## Song-Anchored Distillation: 《落花流水》(2006, 《Life Continues...》)
+
+- **反转成语**: 落花有意流水无情被改写, 流水不是无情, 是清楚自己身份不过送运; 载花一程, 水蒸发成云, 花下游生根, 各行各路。
+- **劝自己洒脱劝到破功**: 全曲劝分开不用憾事口吻、习惯无常才会庆幸, 末句承认经历过最温柔共震。结构上的自我推翻是全曲眼泪所在, 写放下题材留一句破功句。
+- **Credit**: 词黄伟文, 曲 Eric Kwok 与陈奕迅本人, 编曲 Eric Kwok 与 Jerald Chan。
+
+## Song-Anchored Distillation: 《富士山下》(2006, 《What's Going On...?》)
+
+- **富士山爱情论**: 喜欢一个人如喜欢富士山, 看得到搬不走, 自己走过去, 逛过就足够; 选物三准则美感、独特性、多层联想, 换成长城就不成立。
+- **唱的人是走的那个**: 不是放手者自白, 是离开者劝对方放下, 还要对方看清他不是山只是普通人; 旧风褸磨到有襟花, 时间用磨损计量不用纪念日, 结尾送赠风褸解咒, 圣物变回一件衫。
+- **Credit**: 词林夕, 曲泽日生 (19 岁 15 分钟写就的参赛曲, 词后填), 编曲陈珀与 C.Y. Kong; 国语版《爱情转移》同词人另一故事。长密乐句靠词的碎片叙事撑住不拖沓。
+
+## Song-Anchored Distillation: 《最佳损友》(2006, 《Life Continues...》)
+
+- **友情版分手歌**: 写曾经亲密如今失联的朋友, 旧知己变不到老友、来年陌生的是昨日最亲的某某; 友情也求天长地久, 散场同样痛。题材错位 (用情歌规格写友情) 是记忆点。
+- **录音状态即表演**: 作曲人说他录时全程眼湿却哭不出来, 这种压住的情绪把歌唱活。唱放下题材, 眼泪在声音边缘比嚎哭可信。
+- **Credit**: 词黄伟文, 曲 Eric Kwok, 编曲 Eric Kwok 与 Jerald Chan。坊间传闻与杨千嬅的友情有关, 未经当事人证实, 只作传闻不作事实引用。
+
+## Song-Anchored Distillation: 《夕阳无限好》(2005, 《U87》)
+
+- **化用古诗反其意**: 歌名取李商隐夕阳无限好只是近黄昏, 写明知美好正在结束仍享受最后时光; 自我对话结构, 感性的我与理性的我辩论。
+- **镜子式歌词**: 林夕自述好歌词是镜子, 可读爱情可读人生; 坊间传写给张国荣, 他从未确认, 不作事实引用。
+- **Credit**: 词林夕, 曲 Eric Kwok。
+
 ## Gotchas
 
 - **Do not over-stylize with heavy R&B runs**: Over-singing breaks the speech-like honesty that makes Eason Chan's ballads hit emotionally.
