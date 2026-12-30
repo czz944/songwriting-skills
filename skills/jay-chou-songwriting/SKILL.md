@@ -1,18 +1,32 @@
 ---
 name: jay-chou-songwriting
-description: Summarize, analyze, and apply Jay Chou's (周杰伦) songwriting techniques, harmony habits, arrangement craft, and hidden musical easter eggs. Use when the user asks to analyze a Jay Chou song, break down his composition/arrangement tricks, write lyrics/melody/chord progressions in a Jay Chou style, or explore musical easter eggs (彩蛋/小巧思) like string counterpoint, panning gags, reversed audio, or lyrical wordplay.
+description: Summarize, analyze, and apply Jay Chou's (周杰伦) songwriting techniques, vocal timbre and delivery, harmony habits, arrangement craft, and hidden musical easter eggs (including AI music Vocal/Style prompt templates). Use when the user asks to analyze a Jay Chou song, break down his composition/arrangement tricks, write lyrics/melody/chord progressions in a Jay Chou style, build a Flow Music/AI music prompt, or explore musical easter eggs (彩蛋/小巧思) like string counterpoint, panning gags, reversed audio, or lyrical wordplay.
 ---
 
 # jay-chou-songwriting
 
-A practical framework for analyzing Jay Chou's composition, harmony, arrangement, and easter-egg craft, and applying those techniques when critiquing songs or generating new song concepts and demos.
+A practical framework for analyzing Jay Chou's vocal identity, composition, harmony, arrangement, and easter-egg craft, and applying those techniques when critiquing songs, generating demos, or building AI music prompts.
 
 ## When to Use
 
-- Analyzing how a specific Jay Chou song is written, harmonized, or arranged
-- Summarizing Jay Chou's recurring songwriting habits and musical signatures
+- Analyzing how a specific Jay Chou song is written, sung, harmonized, or arranged
+- Summarizing Jay Chou's recurring songwriting habits, vocal timbre, and musical signatures
 - Discovering or explaining hidden details and easter eggs (小巧思/彩蛋) in his discography
-- Designing a chord progression, melody contour, arrangement blueprint, or lyric-music interaction inspired by his style
+- Designing a chord progression, melody contour, arrangement blueprint, lyric-music interaction, or AI music prompt (`Style:` / `Vocal:`) inspired by his style
+
+## Vocal Identity & Delivery (音色与唱法特征)
+
+- **Warm, slightly nasal youthful tenor**: Bright yet slightly husky mid-range with subtle nasal resonance, giving nostalgic pop ballads an approachable, boyish intimacy.
+- **Relaxed, understated articulation**: Soft consonants and conversational phrasing (often described as intentionally blurred or unhurried diction) that blend the voice smoothly into the groove instead of clipping every syllable sharply.
+- **Dry close-mic verses to airy head voice**: Opens verses close and breathy like whispering near the ear; transitions gently into tender, airy head-voice falsetto on higher phrases instead of forceful belting.
+- **Voice as an instrument**: Treats vocals as rhythmic or timbral events (whispered dry verses, multi-layered harmonies such as the four distinct vocal layers in *爱在西元前*'s final chorus, nasal/character voices, near-spoken rap, or delicate Chinese-opera-inspired falsetto touches).
+
+### Ready-to-Use AI Music `Vocal:` Descriptor
+
+```text
+Vocal:
+Warm, slightly husky and subtly nasal youthful Mandopop male tenor; relaxed, understated phrasing with soft consonants and conversational articulation in the verses, intimate and slightly breathy as if whispering by the ear. Transitions seamlessly into tender, airy head-voice falsetto on higher phrases, restrained rather than belting in the chorus, layered with soft whispered harmonies in the final chorus.
+```
 
 ## Core Songwriting Techniques
 
@@ -28,7 +42,6 @@ A practical framework for analyzing Jay Chou's composition, harmony, arrangement
 
 - **Weak-beat, conversational chorus entry**: Starts lyrical choruses softly on a weak beat with sparser note density so it feels like quiet confession rather than belting (*说好不哭*, *等你下课*, *听妈妈的话*), making it easy for crowds to sing along.
 - **Pentatonic fusion (中国风)**: Combines traditional Chinese pentatonic melodies (宫商角徵羽) with modern R&B, hip-hop, or jazz harmony, accented by brief guzheng/pipa/erhu timbres rather than heavy-handed decoration.
-- **Voice as an instrument**: Treats vocals as rhythmic or timbral events (whispered dry verses, multi-layered harmonies, nasal or character voices, near-spoken rap).
 - **Anti-repetition flexing**: Occasionally breaks pop symmetry deliberately, such as *乱舞春秋* featuring eight distinct chorus melody phrases without direct repetition.
 
 ### 3. Arrangement, Space & Classical Collage
@@ -52,17 +65,19 @@ Use these concrete archetypes to spot or invent "aha" details where music, lyric
 
 ## Analysis & Creation Workflow
 
-1. **Identify the goal**: Determine whether the user wants a song teardown, a curated list of tricks/easter eggs, or a blueprint for writing an original song in this style.
-2. **Audit across 4 layers**: Break down the piece or design by:
+1. **Identify the goal**: Determine whether the user wants a song teardown, a curated list of tricks/easter eggs, a blueprint for writing an original song, or a complete AI music prompt (`Title` / `Style` / `Vocal` / `Lyrics`).
+2. **Audit across 5 layers**: Break down the piece or design by:
+   - Vocal identity & delivery (timbre, articulation, close-mic vs. airy falsetto, harmony layers)
    - Harmony (key, chord progression, borrowed/secondary dominant chords, ii-chord 11th anticipation)
    - Melody & rhythm (pentatonic vs. diatonic, weak-beat entry, syncopation, phrasing density)
    - Arrangement & sound design (space/reverb shift, core instruments, classical/ambient touches)
    - Micro-craft / easter egg (at least one deliberate lyric-music interplay)
 3. **Explain the "why"**: For every musical technique or egg, state the emotional or narrative effect it creates rather than just naming music-theory jargon.
-4. **Stay concrete**: Anchor observations with exact timestamps, lyric lines, scale degrees, or chord symbols when confirmed. When creating a new song idea, output a compact blueprint with a suggested chord loop, vocal entry feel, arrangement arc, and 1 to 2 original easter-egg hooks.
+4. **Stay concrete**: Anchor observations with exact timestamps, lyric lines, scale degrees, or chord symbols when confirmed. When creating a new song idea or AI prompt, pair the `Vocal:` descriptor block with a compact `Style:` prompt and 1 to 2 original easter-egg hooks.
 
 ## Gotchas
 
 - **Do not invent unverified easter eggs or music theory**: Fan lore around Jay Chou is full of unverified rumors. Only cite exact timestamps, chord names, or hidden-audio claims you have verified or clearly label fan interpretations as theories.
 - **Avoid piling every trick into one song**: His ballads stay restraint-first (piano + strings + subtle anticipation note), while his theatrical tracks (*以父之名*, *乱舞春秋*) handle dense layers and skits. Match technique density to song mood.
+- **Describe vocal traits, not just names**: For AI music prompts, concrete descriptors (husky, slightly nasal, airy falsetto, relaxed phrasing, close-mic dry verse) yield better results and avoid platform artist-name filters.
 - **Distinguish composition from lyricist contributions**: Note when cleverness comes from lyricists (for example, Vincent Fang's imagery or Huang Junlang's concepts) versus Jay's melody, harmony, and production choices.
