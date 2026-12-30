@@ -68,6 +68,14 @@ Dark, warm male tenor with a weighty, emotive falsetto that keeps chest resonanc
 - **Sung-rapped monotone verses**: Verse melody spans about an octave rooted in monotone runs, staccato and conversational, falsetto ad-libs floating above the heavy bassline. Detached confidence, not emotional pleading; this is the pop-crossover lane's vocal posture.
 - **Credit split**: Daft Punk (Thomas Bangalter, Guy-Manuel de Homem-Christo) brought the drum loop, vocoder signature, and synth palette from their Paris session; Doc McKinney and Cirkut share production, DaHeala co-writes. The French-touch layer is theirs, the narrator is his.
 
+## Song-Anchored Distillation: *Popular* (2023, with Playboi Carti & Madonna)
+
+- **三代人同框选角**: 纸面上怪的组合互补成立, Weeknd 与 Madonna 在 plinking 节奏上给流行华彩, Carti 用标志性含混说唱点缀收尾。合作选角按音色功能分工, 不按名气排座次。
+- **2000 年代初 R&B 复古律动**: 中速 R&B, booming 合成器加 plinking 打击乐, 断奏吉他拨弦加重摇摆贝斯线。复古感靠打击乐音色与贝斯律动, 不靠采样老歌。
+- **三人三种人声功能**: Weeknd 高音区 hook 顺滑假声带阴冷观察, Madonna 干声念白式对位 (老练者的蔑视), Carti 高音尖嗓 bridge 加 ad-lib 当打击乐层。同一主题 (名利诱惑) 三个视角: 观察者、过来人、已拥有者。
+- **甜嗓藏毒词**: 音色舒缓浪漫, 歌词却阴险操控, 落差即角色。写反派视角时旋律越甜, 词越冷。
+- **Credit 分层**: 制作 The Weeknd、Metro Boomin、Mike Dean、Tommy Rush; 原为 Weeknd 与 Carti 双人版, Madonna 后加入。为影视原声而作 (*The Idol*), 主题先行。
+
 ## Gotchas
 
 - **Falsetto plus reverb is not the style**: Without chest weight under the falsetto, minor-key restraint, and the confessional narrator, it reads as generic sad R&B.
