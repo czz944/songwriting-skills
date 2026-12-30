@@ -75,6 +75,15 @@ Use these concrete archetypes to spot or invent "aha" details where music, lyric
 3. **Explain the "why"**: For every musical technique or egg, state the emotional or narrative effect it creates rather than just naming music-theory jargon.
 4. **Stay concrete**: Anchor observations with exact timestamps, lyric lines, scale degrees, or chord symbols when confirmed. When creating a new song idea or AI prompt, pair the `Vocal:` descriptor block with a compact `Style:` prompt and 1 to 2 original easter-egg hooks.
 
+## Song-Anchored Distillation: 《发如雪》(2005, 《十一月的萧邦》)
+
+- **先有词后有曲的唯一中国风**: 方文山先写好词, 周杰伦约两小时谱曲, 是两人中国风合作中仅有的一首先词后曲。借方法: 词先行时先定最有记忆点的意象句, 段落按可入乐的结构切分, 再让旋律服务文字的故事连贯性。词层细节见 `vincent-fang-lyrics`。
+- **纯五声音阶, 向下加宽**: 全曲只用 do re mi sol la, 不用 fa 与 si 装饰音; 旋律宽度不是向上扩展, 而是向下移两个音 (sol la do re mi sol la do), 副歌再用一个高音 do 精准交代。原调起调极高, 男声后段多需假音, 写歌时把高音点只留一处。
+- **西洋律动支配, 民族乐器点缀**: 林迈可编曲, 开头十秒雨声加划刀音效, 钢琴带出开篇, 古筝主导旋律, 厚重鼓点, rap 段低音提琴。古筝等音色为虚拟乐器且刻意克制, 真古筝的丝竹声反而抢戏: 中国风乐器用量少, 才不喧宾夺主, 框架是现代流行律动。
+- **三种唱腔玩声线**: 中式古典委婉唱法、rap 念词、结尾童谣式儿化音"啦儿啦" (录音室即兴, 灵感来自南拳妈妈《牡丹江》), 加"红尘醉"飙高音。假正经唱真性情, 随性对味胜过字正腔圆。
+- **意象造词与化典并行**: "狼牙月""前世柜""缘字诀"是方文山原创造词, "伊人"出《诗经·蒹葭》, 歌名化李白"朝如青丝暮成雪", 化蝶与"本来无一物"收束两世错过。造词负责新鲜感, 典故负责厚度, 比例约对半。
+- **Credit 分层**: 词方文山, 曲周杰伦, 编曲林迈可。雨声刀声与古筝克制是编曲层, 五声向下加宽与三种唱腔是曲唱层, 意象系统是词层。
+
 ## Gotchas
 
 - **Do not invent unverified easter eggs or music theory**: Fan lore around Jay Chou is full of unverified rumors. Only cite exact timestamps, chord names, or hidden-audio claims you have verified or clearly label fan interpretations as theories.
