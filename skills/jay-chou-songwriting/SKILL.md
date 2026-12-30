@@ -182,3 +182,16 @@ Use these concrete archetypes to spot or invent "aha" details where music, lyric
 - **Avoid piling every trick into one song**: His ballads stay restraint-first (piano + strings + subtle anticipation note), while his theatrical tracks (*以父之名*, *乱舞春秋*) handle dense layers and skits. Match technique density to song mood.
 - **Describe vocal traits, not just names**: For AI music prompts, concrete descriptors (husky, slightly nasal, airy falsetto, relaxed phrasing, close-mic dry verse) yield better results and avoid platform artist-name filters.
 - **Distinguish composition from lyricist contributions**: Note when cleverness comes from lyricists (for example, Vincent Fang's imagery or Huang Junlang's concepts) versus Jay's melody, harmony, and production choices.
+
+## Song-Anchored Distillation: 《夜曲》(2005, 《11月的萧邦》)
+
+分类: 周氏严肃小调/伪古典说唱, 非中国风, 不进中国风选型表。词方文山 (交叉引用 vincent-fang-lyrics), 曲/制作周杰伦, 编曲林迈可。专辑第一主打、最早完成、整张精神所在; 电台首播选在肖邦逝世纪念日。
+
+可迁移规则:
+
+- **夺物之情**: 七里香是寄情于物, 夜曲是夺物之情。蚂蚁嗜血、鸽子不再象征和平、玫瑰失去红色、乌鸦安静、断翅蜻蜓, 每个意象的正常情感被抽走, 世界因爱人离去而失序。写心死不要写哭, 写万物失常。
+- **哥特意象群**: 腐肉、枯井、墓地、乌云、断翅, 意象同属一个衰败系统, 不混搭。意象群先定系统再填词。
+- **借名不借曲**: 歌名借肖邦夜曲, 音乐并不引用肖邦, 钢琴只是分解和弦打底。借经典之名定气质, 内容完全原创, 是合法的致敬法。
+- **死亡定张力**: 周杰伦自述用死亡表现张力, MV 首度写女主角已过世。情歌把分手升级为永别, 张力翻倍, 但只用一次, 滥用变狗血。
+- **古典吉他加饶舌**: 林迈可编曲鼓点突出, 古典味吉他旋律配 rap, 小调情歌的炫法。编曲 credit 归林迈可, 不要算到词曲头上。
+- **副歌画面句**: 为你弹奏肖邦的夜曲纪念死去的爱情, 一句同时给动作、对象、主题, 是 Hook line 面子与里子兼备的示范。
