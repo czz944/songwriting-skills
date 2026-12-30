@@ -62,3 +62,29 @@ A practical craft guide distilled from Huang Junlang's (黄俊郎 / Alang) inter
 - **Avoid lecturing with art or mystery trivia**: Every reference (Magritte, Dalí, Holmes, *The Godfather*) should spark an immediate image or joke, not read like an encyclopedia entry.
 - **Keep Huang Junlang distinct from Vincent Fang**: Fang favors classical Song Ci imagery, rain/porcelain motifs, and subtle verbal grace (转品); Huang favors Western cinema, painting/sculpture nods, mystery plots, role-play, and sharp comic-tragic contrast.
 - **Separate lyrics from composition/production**: Credit opera intros, vocal compression, and multi-month orchestral arrangements (such as Michael Lin or Baby Chung's work on *夜的第七章*) to the composer and arrangers.
+
+## 深度补充 (2026-12-30 按蒸馏深度标准加强)
+
+### 本人访谈与自述
+
+- **方文山是第一任作词老师**: 凤凰网非常道专访中他自述, 方文山帮他发书、到处跟老师说让阿郎写写看、还教他写词; 他至今不敢自称会作词, 博客上有人问作词问题他都说去问方老师。写他的风格时保留这份心虚和自嘲, 不要写成大师口吻。
+- **写词是穿衣, 画画是洗澡**: 他自述写词是穿衣着装给别人看, 画画是洗澡没人看得到。他的第一身份是画家作家, 作词是副业, 产量低而精。
+- **不认为自己是作词人**: 他说写书画画感觉太强烈, 写歌也有成就感但满足不了虚荣心; 志向在书, 不在词。
+- **以父之名自评**: 他说喜欢这首因为有它的意义, 但结构文字没有比某些歌好; 歌词是拿来唱的, 用文章角度看写不出好歌词, 最重要不无聊、有趣、特别, 又要简单好记。
+- **成名心虚**: 以父之名一炮走红后歌手纷纷邀歌, 他心虚觉得不是自己的功劳是帮周杰伦写, 这是他不爱聊歌词的原因。
+
+### 人生与时代语境
+
+- 1973 年生于高雄林园, 台北大学地政系, 画家作家作词人; 著作这本书 (2002) 等, 画作人物多无五官, 黑白为主。
+- 认识周杰伦前从未写过歌词, 画漫画写专栏; 周杰伦丢来两首 demo 让他挑, 他选了以父之名那首, 一炮走红。
+- 穷困期坚持画画写书无收入, 赚钱给家人朋友, 在台北无车无房; 怪人形象是他本人, 不是人设包装。
+
+### 代表作清单 (credit 分层)
+
+- 周杰伦: 以父之名、将军、逆鳞、夜的第七章、牛仔很忙、乔克叔叔、跨时代、免费教学录影带、水手怕水、窃爱、前世情人、Mojito、最伟大的作品、圣徒、天地一斗、蛇舞、轨迹。
+- 注意: 止战之殇、威廉古堡是方文山词, 不是黄俊郎, 不要混。黑暗三部曲说法坊间不一, 以父之名与夜的第七章是他的叙事姊妹篇。
+- 跨时代与天地一斗被乐评视为对师傅方文山威廉古堡、斗牛的大气重铸; 窃爱取材卡门与香水。
+
+### 材料边界
+
+- 网上关于他的访谈多为转述和专栏整理, 一手专访稀少; 内容农场式文章 (细节互相矛盾) 已剔除不用。引用他的话只用有出处的转述并标注。
