@@ -131,6 +131,14 @@ Use these concrete archetypes to spot or invent "aha" details where music, lyric
 - **65/35 定律**: 方文山自述一首歌动人 65% 靠旋律 35% 靠词意, 编曲可改歌手可换, 聆听度以作曲为主作词为辅。写歌预算分配照此: 先保旋律, 再雕词。
 - **Credit 分层**: 词方文山, 曲周杰伦, 编曲黄雨勋。MV 方文山执导西塘汉服版与书法版双版本。
 
+## Song-Anchored Distillation: 《东风破》(2003, 《叶惠美》)
+
+- **中国风开山, 三方面全符合**: 周方合作中第一首词曲编三方面都很符合中国风概念的歌, 跨越三代传唱。定品类之作: 先立全套规矩, 后人照着填。
+- **五声骨架加 fa/si 装饰音**: G 调, 95% 以上五声音阶, 几个单音用 fa/si 作装饰音扩充情绪转换 (如"圆""寞"用 fa, "琶""弹"用 si), 不拘泥古典。纯五声是规矩, 装饰音是自由, 比例约 95/5。
+- **古典骨架西方血肉**: 林迈可编曲, 钢琴前奏带入, 第二遍主歌 R&B 电鼓进来贯穿全曲, 副歌前古筝过场, 副歌加吉他。中国风曲调兼具时尚节奏感, 靠节奏血统而非换旋律。
+- **不炫技娓娓道来**: 演唱无复杂唱腔无强烈波动, 真切深情讲故事; 副歌和声自己叠几轨人声当乐器。词层: 抽象转具象 (一盏离愁、一壶漂泊对仗), 歌名非词牌是自创组合, "酒暖回忆思念瘦"化李清照, 见 `vincent-fang-lyrics`。
+- **Credit 分层**: 词方文山, 曲周杰伦, 编曲林迈可。
+
 ## Gotchas
 
 - **Do not invent unverified easter eggs or music theory**: Fan lore around Jay Chou is full of unverified rumors. Only cite exact timestamps, chord names, or hidden-audio claims you have verified or clearly label fan interpretations as theories.
