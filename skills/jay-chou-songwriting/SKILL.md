@@ -123,6 +123,14 @@ Use these concrete archetypes to spot or invent "aha" details where music, lyric
 - **感叹式唱腔**: 副歌拉长嗓音是他中国风少见唱法, 感叹式语气唱"我说缘分"是亮点; 时而感叹时而悲壮时而潇洒, 像退隐侠客终究离不开江湖。
 - **Credit 分层**: 词方文山, 曲周杰伦, 编曲黄雨勋。
 
+## Song-Anchored Distillation: 《天涯过客》(2014, 《哎呦, 不错哦》)
+
+- **主歌无代词纯画面, 副歌才给人物**: 主歌通篇没有你我他, 只经营场景时空 (北风雁南下、独饮一夜茶、晨霜抖落、抚琴弦外之音), 副歌再酝酿人物情绪。方文山自评 A1 A2 主歌写得比副歌好。借方法: 先让听众住进画面, 再告诉他谁在里面。
+- **段落通韵**: 全曲三种韵脚, 一整段一个韵, 韵脚让文字呼吸。歌词三元素 (韵脚、人称代词、情感最大公约数) 在这首是教科书示范, 词层见 `vincent-fang-lyrics`。
+- **黄雨勋最佳中国风编曲**: 开头弦乐伴合成器点缀如滴水石穿, 笛声二胡随之, 第二段主歌古筝与大段弦乐古今交融, 间奏民乐气势全开。旋律国风味稍淡易被低估, 编曲把韵味补回来: 旋律与编曲分工, 一方淡一方浓。
+- **65/35 定律**: 方文山自述一首歌动人 65% 靠旋律 35% 靠词意, 编曲可改歌手可换, 聆听度以作曲为主作词为辅。写歌预算分配照此: 先保旋律, 再雕词。
+- **Credit 分层**: 词方文山, 曲周杰伦, 编曲黄雨勋。MV 方文山执导西塘汉服版与书法版双版本。
+
 ## Gotchas
 
 - **Do not invent unverified easter eggs or music theory**: Fan lore around Jay Chou is full of unverified rumors. Only cite exact timestamps, chord names, or hidden-audio claims you have verified or clearly label fan interpretations as theories.
