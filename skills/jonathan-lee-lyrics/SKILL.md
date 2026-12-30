@@ -55,3 +55,14 @@ A practical craft guide distilled from Jonathan Lee's (李宗盛) lyric worldvie
 - **Avoid ornate imagery**: Classic rain/moon/porcelain elegance belongs to Vincent Fang; Jonathan Lee hits through plainspoken psychological truth.
 - **Do not quote full copyrighted lyrics**: Cite only brief illustrative lines when explaining techniques.
 - **Separate lyric craft from vocal delivery**: Credit melody phrasing, guitar accompaniment, and spoken-sung timing to composition/performance choices.
+
+## 深度补充: 本人分享心得 (2026-12-30 按蒸馏深度标准加强)
+
+来源: 浙江音乐学院李吉他星光音乐会分享报道。
+
+- 好的音乐人先是好的观察者: 很少写自己, 二十多年揣摩别人在想什么, 把别人讲不出的故事讲出来就成功第一步; 保安、按摩师、摆摊姑娘都写过。
+- 一百个金句是两万句里挑的: 写歌慢, 不要急, 耐心才想得出更好句子; 第一句放哪句是磨出来的。
+- 歌词领先: 自认旋律和声一般, 曲和编曲都为歌词服务; 华语流行第一要义是歌词。
+- 歌词三阶段: 黑纸白字读有力量, 读出声不一样, 放进旋律第三层; 光看词感动到不行才是好词。
+- 唱歌是讲话的延伸, 歌词是一场对白, 找不到语气唱不好听。
+- 做音乐不要太有目的否则受大苦; 努力为跟别人不一样, 不努力就要回家送瓦斯。

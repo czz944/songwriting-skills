@@ -63,3 +63,14 @@ A practical craft guide distilled from Lin Xi's (林夕 / Albert Leung) intervie
 - **Keep Lin Xi distinct from Vincent Fang and Huang Junlang**: Vincent Fang builds classical visual montage (转品/中国风/宋词意象); Huang Junlang stages theatrical mystery plots, gothic rituals, and comic-tragic personas; Lin Xi writes cool, intimate psychological observation shaped by impermanence and everyday urban life.
 - **Avoid quoting full copyrighted lyrics**: Cite only brief illustrative lines when explaining a technique.
 - **Separate lyric craft from melody/arrangement**: Credit melodies (e.g., Christopher Chak) and arrangements (e.g., Po Chen / C.Y. Kong) separately from Lin Xi's lyric choices.
+
+## 深度补充: 本人讲座心得 (2026-12-30 按蒸馏深度标准加强)
+
+来源: 香港书展词海任我行讲座实录 (数英转载)。
+
+- 三个十年: 第一个学技巧与 Hook line, 第二个哲理歌, 第三个立体看世界。写他的风格先定用哪个十年, 不要混。
+- 歌词是听的不是看的, 与现代诗不同; 怀功利心想写成文学, 通常只剩纯文学命运。
+- Hook line 面子与里子: 副歌第一句是歌手现青筋那句, 面子易记押韵无多余字, 里子是内涵; 最金的金句能让想自杀的人听完去做社工。
+- 阿妈是女人: 道理人人懂, 直接讲赶客; 掌握聪明说法说放下自在, 是第三个十年的功课。
+- 戴着镣铐跳舞: 广东歌几乎全先有旋律后有词, 框架是镣铐也是蓝图; 坚持押韵为自己年代争光。
+- 不甘心才成长; 上了天堂仍要找第二个天堂。

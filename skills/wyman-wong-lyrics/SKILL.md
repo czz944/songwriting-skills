@@ -73,3 +73,12 @@ A practical craft guide distilled from Wyman Wong's (黄伟文) signature Canton
 - **Cruelty needs tenderness underneath**: Pure spite reads as the early revenge mode only; the mature signature is stripping illusions in order to console.
 - **Avoid quoting full copyrighted lyrics**: Cite only brief illustrative lines when explaining a technique.
 - **Separate lyric craft from melody and arrangement**: Credit composers (Eric Kwok, 陈辉阳, Christopher Chak is Lin Xi's partner, not his) and arrangers separately from lyric choices.
+
+## 深度补充: 本人自述与语境 (2026-12-30 按蒸馏深度标准加强)
+
+- 第一原则文法正确; 作品逾 1500 首, 第一千首裙下之臣, 第 1500 首 We Are。
+- 自言受林振强影响; 与林夕不争座次, 林夕是词神我是普通人, 代价不同。
+- 电台 DJ 加时装专栏出身, 解释了品牌衣服店铺入词: 不是抽象的爱, 是穿某件外套在某家店等人的爱。
+- 填词是不会惹人厌的行当: 一个人自得其乐不需合作; 自认利器, 过了 30 岁目标是磨钝自己。
+- 好词不会为钱生: 不敷衍砸招牌, 创作无固定招数但不晦涩, 产品出来才命名; 经历左右创作, 幸福时写不出惨淡。
+- 事情发生前人定胜天, 尘埃落定命有定数。
