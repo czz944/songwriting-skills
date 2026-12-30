@@ -60,6 +60,14 @@ Dark, warm male tenor with a weighty, emotive falsetto that keeps chest resonanc
 3. **Build the space**: Sparse minor-key loop, sub-bass, drums either submerged half-time or driving four-on-the-floor, upper midrange left empty for the voice.
 4. **Assemble the prompt**: Build `Title` / `Style` / `Vocal` / `Lyrics` in that order: title as the confession, `Style:` with tempo, era palette, and chord loop, the `Vocal:` descriptor above, then lyrics with the plainly stated hook repeated like a mantra.
 
+## Song-Anchored Distillation: *Starboy* (2016, feat. Daft Punk)
+
+- **Pedal bass against moving chords**: A minor at about 93 BPM, loop Am, G, F, G (i, VII, VI, VII). The synth bass drones on the tonic A while piano chords shift above it, building tension that only releases when the bass finally moves to match the chords in the second half of each chorus. Borrow the method: freeze the bass, move the harmony, ration the release.
+- **Two-line chorus, call and response**: The chorus is only two lead lines, a melodically vibrant call, a prolonged rest, then a monotone descending payoff delivered matter-of-fact. The rest is where the hook breathes; do not fill it.
+- **Vocoder taunt as background character**: Daft Punk's vocoder-processed "ha-ha" vocals run under and between the lead lines, mocking from the background. One processed background voice with an attitude can replace a whole harmony stack.
+- **Sung-rapped monotone verses**: Verse melody spans about an octave rooted in monotone runs, staccato and conversational, falsetto ad-libs floating above the heavy bassline. Detached confidence, not emotional pleading; this is the pop-crossover lane's vocal posture.
+- **Credit split**: Daft Punk (Thomas Bangalter, Guy-Manuel de Homem-Christo) brought the drum loop, vocoder signature, and synth palette from their Paris session; Doc McKinney and Cirkut share production, DaHeala co-writes. The French-touch layer is theirs, the narrator is his.
+
 ## Gotchas
 
 - **Falsetto plus reverb is not the style**: Without chest weight under the falsetto, minor-key restraint, and the confessional narrator, it reads as generic sad R&B.
