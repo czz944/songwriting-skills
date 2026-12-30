@@ -99,6 +99,14 @@ Use these concrete archetypes to spot or invent "aha" details where music, lyric
 - **编曲拿奖的切换点**: 钟兴民凭此曲获首届全球流行音乐金榜年度最佳编曲。切换不是渐变是急转: 一遍完整现代段落建立预期, 再整段翻面, 惊喜来自落差。
 - **Credit 分层**: 词方文山, 曲周杰伦, 编曲钟兴民。现代段的吉他抒情与古代段的民族乐器群、京剧吊嗓模拟都是编曲与唱腔层设计, 词层短句写景见 `vincent-fang-lyrics`。
 
+## Song-Anchored Distillation: 《兰亭序》(2008, 《魔杰座》)
+
+- **明亮五声写出小调凄美**: 纯五声调式不用 fa 与 si, 最后一遍副歌不转调 (少有)。旋律跨两个八度来回穿梭, 副歌最高音 la, 把两八度内五声全用上; 五声本明亮, 却写出半音阶小调的凄美感。对比《青花瓷》一个八度内的严谨, 这首靠跨度与难度。
+- **二胡先行副歌旋律**: 钟兴民编曲, 前奏二十五秒二胡先缓缓拉出副歌主旋律, 节奏鼓与弦乐在后; 配唱改钢琴铺底加东方小鼓, 锣声进副歌。二胡作主配乐易苦情, 因旋律高亢华彩反而凄美: 乐器气质靠旋律线改写。
+- **京剧小旦吊嗓复唱副歌**: 副歌后以京剧小旦吊嗓方式重复一遍, 剧中剧; 间奏儿化音中式 rap 已成周式风格, 隐约带京剧味。戏腔是标签不是噱头, 放在复唱位置而非主唱位置。
+- **书法隐喻贯穿**: 临帖比追寻爱情, 千年碑易拓难拓你的美, 无关风月化欧阳修"此恨不关风与月", 情字何解怎落笔都不对。一门传统技艺的动作词汇 (临、拓、悬笔、落笔) 全部转成爱情动作。词层见 `vincent-fang-lyrics`。
+- **Credit 分层**: 词方文山, 曲周杰伦, 编曲钟兴民。
+
 ## Gotchas
 
 - **Do not invent unverified easter eggs or music theory**: Fan lore around Jay Chou is full of unverified rumors. Only cite exact timestamps, chord names, or hidden-audio claims you have verified or clearly label fan interpretations as theories.
