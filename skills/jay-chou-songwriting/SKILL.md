@@ -168,6 +168,14 @@ Use these concrete archetypes to spot or invent "aha" details where music, lyric
 - **演唱会收尾曲逻辑**: 多年以此曲收尾, 因"把永远爱你写进诗的结尾"一句。写一首能当仪式收尾的歌: 结尾句要能被全场接唱且点题。
 - **Credit 分层**: 诗方文山, 曲周杰伦, 编曲钟兴民, 合声编写周杰伦。
 
+## Song-Anchored Distillation: 《园游会》(2004, 《七里香》)
+
+- **场景作情感容器**: 高度具体的公共场景 (校园园游会) 预设情感基调, 人潮中相遇、临时摊位、气球彩旗、陌生人经过的偶然性。光线气味嘈杂与局部安静等感官细节是情感直接载体, 不是背景装饰。
+- **只写爱情起点**: 不写相爱争吵分离全过程, 聚焦最微小珍贵的时刻, 心跳开始那一下。题材越小, 细节越要具体 (秋刀鱼的滋味这类生活化细节)。
+- **最轻盈编曲**: 洪敬尧编曲, 木吉他分解和弦主导, 节奏明快不激烈, 弦乐保持室内乐温柔体量, 无刻意情绪高潮。R&B 情歌型款配学生语汇。
+- **罕见的透明演唱**: 音色明亮吐字清晰, 没有惯常切分变化与含混感, 直接自然倾诉。招牌唱法可以为题材让路, 青涩题材配青涩唱法。
+- **Credit 分层**: 词方文山, 曲周杰伦, 编曲洪敬尧。词层见 `vincent-fang-lyrics`。
+
 ## Gotchas
 
 - **Do not invent unverified easter eggs or music theory**: Fan lore around Jay Chou is full of unverified rumors. Only cite exact timestamps, chord names, or hidden-audio claims you have verified or clearly label fan interpretations as theories.
