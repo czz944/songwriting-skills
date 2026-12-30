@@ -31,6 +31,7 @@
 | --- | --- | --- |
 | `vincent-fang-lyrics` | 方文山 | 意象系统、转品、古今融汇、韵脚 |
 | `lin-xi-lyrics` | 林夕 | 执念与无常、日常物件、情绪克制 |
+| `wyman-wong-lyrics` | 黄伟文 | 城市表面、物件隐喻、系列写作、残酷劝慰与末句破功 |
 | `huang-junlang-lyrics` | 黄俊郎 | 哥特叙事、悬疑反转、艺术史引用 |
 | `jonathan-lee-lyrics` | 李宗盛（作词） | 小人物视角、中年直白、生活化比喻 |
 
@@ -47,7 +48,7 @@
 
 一首歌拆成三层，各选一个技能叠加，不要让 agent 随机挑：
 
-- **作词层**：方文山 / 林夕 / 黄俊郎 / 李宗盛（作词）
+- **作词层**：方文山 / 林夕 / 黄伟文 / 黄俊郎 / 李宗盛（作词）
 - **作曲演唱层**：周杰伦 / 林俊杰 / 李宗盛（创作）/ 陈奕迅 / 任贤齐 / 中岛美雪 / The Weeknd / Justin Bieber / Bruno Mars / James Blunt / Chris Brown / Ed Sheeran / Charlie Puth / Ne-Yo
 - **编曲层**：跟随作曲演唱层技能里的编曲小节
 
