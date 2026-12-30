@@ -107,6 +107,14 @@ Use these concrete archetypes to spot or invent "aha" details where music, lyric
 - **书法隐喻贯穿**: 临帖比追寻爱情, 千年碑易拓难拓你的美, 无关风月化欧阳修"此恨不关风与月", 情字何解怎落笔都不对。一门传统技艺的动作词汇 (临、拓、悬笔、落笔) 全部转成爱情动作。词层见 `vincent-fang-lyrics`。
 - **Credit 分层**: 词方文山, 曲周杰伦, 编曲钟兴民。
 
+## Song-Anchored Distillation: 《烟花易冷》(2010, 《跨时代》)
+
+- **小调写歌, 编曲去苦情**: a 小调 (C 大调关系小调), 副歌每小节最后一音拖两拍。黄雨勋编曲前奏十一秒进唱, 近一分钟只用吉他加钢琴, 快进副歌笛声才缓缓来, 第二遍主歌鼓才进来; 节奏乐器音色时尚轻盈, 小调不悲情沉重。对比钟兴民的真乐器靠前, 这首是减法编曲。
+- **气声与真假音转换**: 气生唱法, 吐字清晰到曾被怀疑不是他唱的; 副歌长音拉出孤寂感, 真假音转换是演唱难点; 第二遍与最后副歌间插入的 rap 没有西方嘻哈感, 处处东方神韵。
+- **杜撰故事嫁接真实文本**: 灵感来自《洛阳伽蓝记》, 但将领与女子落发为尼的故事是方文山自撰并发表网络, 原书并无此事; 歌名烟花易冷为原创词。借方法: 真实古籍给时空背景与质感, 故事自己编, 但要分清哪层是史哪层是撰, 不拿杜撰冒充典故。
+- **修辞密度拉满**: 三等三跟排比, 几乎每行有修辞, 只有两句白话; 佛教意象群 (空门、浮屠塔、伽蓝寺) 与荒凉视觉群 (残灯、斑驳城门、老树根) 双线并行。词层见 `vincent-fang-lyrics`。
+- **Credit 分层**: 词方文山, 曲周杰伦, 编曲黄雨勋 (三人同期入行)。此曲金曲奖最佳作曲与最佳作词双提名未获奖, 输给李宗盛《给自己的歌》, 别误记成获奖曲。
+
 ## Gotchas
 
 - **Do not invent unverified easter eggs or music theory**: Fan lore around Jay Chou is full of unverified rumors. Only cite exact timestamps, chord names, or hidden-audio claims you have verified or clearly label fan interpretations as theories.
