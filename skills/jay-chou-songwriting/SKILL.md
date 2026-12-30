@@ -115,6 +115,14 @@ Use these concrete archetypes to spot or invent "aha" details where music, lyric
 - **修辞密度拉满**: 三等三跟排比, 几乎每行有修辞, 只有两句白话; 佛教意象群 (空门、浮屠塔、伽蓝寺) 与荒凉视觉群 (残灯、斑驳城门、老树根) 双线并行。词层见 `vincent-fang-lyrics`。
 - **Credit 分层**: 词方文山, 曲周杰伦, 编曲黄雨勋 (三人同期入行)。此曲金曲奖最佳作曲与最佳作词双提名未获奖, 输给李宗盛《给自己的歌》, 别误记成获奖曲。
 
+## Song-Anchored Distillation: 《红尘客栈》(2012, 《12新作》)
+
+- **客栈作江湖十字路口**: 故事从一间客栈开始, 侠客喝酒歇脚、听传说获情报的地方, 名红尘因身在乱世与七情六欲割舍不断。选一个所有人都会经过的场所当舞台, 群像与主线同框, 不必交代世界观。
+- **通俗故事, 无累字**: 侠客为红颜退隐的老套故事, 靠言简意赅与遣词创意出落不凡, 开场四句即定全篇。歌词信息承载量小, 语意结构必须惊艳, 通篇无累字赘词是硬指标。词层见 `vincent-fang-lyrics`。
+- **四平八稳编曲对纷乱江湖**: 黄雨勋编曲, 前奏只有干净钢琴, 古筝衬底带出主歌, 鼓点很轻一路引路, 间奏巴乌 (彝族苗族乐器), 结尾钢琴与二胡收束, 西方弦乐与爵士鼓垫底。描述厮杀却编得平静, 落差即苍凉。
+- **感叹式唱腔**: 副歌拉长嗓音是他中国风少见唱法, 感叹式语气唱"我说缘分"是亮点; 时而感叹时而悲壮时而潇洒, 像退隐侠客终究离不开江湖。
+- **Credit 分层**: 词方文山, 曲周杰伦, 编曲黄雨勋。
+
 ## Gotchas
 
 - **Do not invent unverified easter eggs or music theory**: Fan lore around Jay Chou is full of unverified rumors. Only cite exact timestamps, chord names, or hidden-audio claims you have verified or clearly label fan interpretations as theories.
