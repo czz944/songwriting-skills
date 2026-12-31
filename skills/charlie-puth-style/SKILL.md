@@ -57,6 +57,16 @@ Light tenor with a smooth, slightly nasal modern pop tone and exact intonation. 
 3. **Place the jazz chord and the anti-drop**: One sophisticated harmony moment in the pre-chorus, chorus hollow with falsetto hook and melodic bass.
 4. **Assemble the prompt**: Build `Title` / `Style` / `Vocal` / `Lyrics` in that order: direct title, `Style:` with lane, tempo, and bass-led palette, the `Vocal:` descriptor above, then lyrics with flip and stack placements marked.
 
+## Song-Anchored Distillation: We Don't Talk Anymore (2016, Nine Track Mind, feat. Selena Gomez)
+
+Credit: written Charlie Puth, Selena Gomez, Jacob Kasher Hindlin; produced by Puth alone. About 100 BPM, C# minor / E major, four-chord loop, tropical house flavor, breezy guitar riff.
+
+- Chorus-first structure B-A-B-A-B: no intro, opens on chorus. Hook is the title sentence itself, a complete emotional statement anyone can quote.
+- Duet as two sides of silence: male and female voices sing the same loss from opposite rooms, never harmonizing into reconciliation. Casting is the lyric.
+- Sweet production, bitter lyric: tropical house breeze over breakup, danceable sadness. Contrast is the signature, same family as Attention anti-drop.
+- Conversational specificity: intimate detail lines over four-chord loop, R&B melody phrasing, falsetto flips on hook tail.
+- Tiny Desk lesson: stripped jazz reharmonization still works, proving melody and harmony carry without production.
+
 ## Gotchas
 
 - **Falsetto alone is not the style**: Without exact intonation, the seamless flip, and the self-stacked wall, it reads as generic pop falsetto. Precision is the identity.
