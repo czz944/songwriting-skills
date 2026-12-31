@@ -67,6 +67,16 @@ Credit: written Charlie Puth, Selena Gomez, Jacob Kasher Hindlin; produced by Pu
 - Conversational specificity: intimate detail lines over four-chord loop, R&B melody phrasing, falsetto flips on hook tail.
 - Tiny Desk lesson: stripped jazz reharmonization still works, proving melody and harmony carry without production.
 
+## Song-Anchored Distillation: See You Again (2015, Furious 7 soundtrack, Wiz Khalifa feat. Charlie Puth)
+
+Credit: written Cameron Thomaz, Charlie Puth, Justin Franks, Andrew Cedar, Dann Hume, Phoebe Cockburn, Joshua Hardy; produced Puth, DJ Frank E, Andrew Cedar, Kevin Weaver, Mike Caren; strings Brian Tyler. Bb major, about 80 BPM, piano ballad.
+
+- Commissioned tribute: written for Paul Walker, but Puth wrote from his own friend Vail Cerullo who died in 2012. Personal grief inside public commission is why it lands.
+- Piano ballad decision: session started synthy dance, Puth suggested piano instead. Subtraction as arrangement courage.
+- Reference vocal kept: Puth recorded guide vocal imagining another singer, filmmakers kept his. The writer voice is the emotion.
+- Rap verse family theme plus sung chorus farewell: two registers, street and hymn, same song. Chorus is a promise not a goodbye, see you again reframes death as reunion.
+- Closing-scene placement: song plays over final parting drive, image and hook fuse permanently.
+
 ## Gotchas
 
 - **Falsetto alone is not the style**: Without exact intonation, the seamless flip, and the self-stacked wall, it reads as generic pop falsetto. Precision is the identity.
