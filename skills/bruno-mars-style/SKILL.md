@@ -57,6 +57,34 @@ Bright high tenor with a clear, punchy, soul-influenced tone. Rhythmically exact
 3. **Write the belt and its answers**: Chorus melody sustained in the upper register, harmony stack and ad-lib answers composed alongside the lead.
 4. **Assemble the prompt**: Build `Title` / `Style` / `Vocal` / `Lyrics` in that order: showman title, `Style:` with lane, tempo, and band palette, the `Vocal:` descriptor above, then lyrics with chant and call-and-response marked.
 
+## 八首单曲选型 (观星录抖音盘点 2026-12-31)
+
+选一首作主锚, 其余只借单点。抒情选 Talking to the Moon, 摇滚选 Runaway Baby, 迪斯科选 Treasure, 放克选 Uptown Funk, 甜歌选 Nothin' on You, R&B 选 That's What I Like, 灵魂选 Leave the Door Open, 慵懒选 The Lazy Song。
+
+### Talking to the Moon (2010, Doo-Wops & Hooligans)
+钢琴抒情, 对月亮说话的孤独独白, 副歌高音 sustained 带哭腔不喊。器物/天体作倾诉对象, 对方不在场张力最大。
+
+### Runaway Baby (2012, Unorthodox Jukebox)
+现代流行摇滚加 70 年代复古狂欢, 快嘴警告式主歌, 坏男人自白, 乐队现场能量, 声音即打击乐。
+
+### Treasure (2012, Unorthodox Jukebox)
+复古迪斯科神曲, 贝斯线即钩子, 副歌珍宝比喻甜而不腻, 舞池洗脑靠律动不靠音量。
+
+### Uptown Funk (2014, Mark Ronson feat. Bruno Mars)
+Funk 文化现代复兴, 前奏一响全场起立, 口号式钩子 don't believe me just watch, 铜管和喊叫当乐器, 客串反客为主的教科书。credit Mark Ronson 主艺人。
+
+### Nothin' on You (2010, B.o.B feat. Bruno Mars)
+说唱主歌加甜副歌, 全都比不上你一句定情, 客串副歌抢走整首歌, 早期成名公式。credit B.o.B 主艺人。
+
+### That's What I Like (2016, 24K Magic)
+R&B 细腻温柔加都市慵懒, 奢侈品清单式宠爱, 律动像深夜呼吸, 副歌滑音和和声堆叠。
+
+### Leave the Door Open (2021, Silk Sonic)
+70 年代灵魂乐复刻, 钢琴和乐队实录, 留门意象含蓄邀约, 和声编排即编曲。credit Silk Sonic 双人组 Anderson .Paak。
+
+### The Lazy Song (2011, Doo-Wops & Hooligans)
+最松弛状态, 雷鬼轻律动, 今天什么都不想做反内卷宣言, 口哨和猴子 MV 记忆点, 简单和弦循环。
+
 ## Gotchas
 
 - **Funk costume is not the style**: Horns and talkbox over a loose groove read as parody. The pocket, the exact consonants, and the sustained high belt are the style; the decade signifiers are seasoning.
